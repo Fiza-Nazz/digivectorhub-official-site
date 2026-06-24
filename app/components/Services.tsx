@@ -235,12 +235,10 @@ export default function ServicesSection() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=JetBrains+Mono:wght@300;400;500&display=swap');
-
         .qs2, .qs2 *, .qs2 *::before, .qs2 *::after { box-sizing: border-box; }
-        .qs2 { font-family: 'Space Grotesk', sans-serif; }
-        .qs2-display { font-family: 'Playfair Display', serif; }
-        .qs2-mono { font-family: 'JetBrains Mono', monospace; }
+        .qs2 { font-family: var(--font-body); }
+        .qs2-display { font-family: var(--font-heading); }
+        .qs2-mono { font-family: var(--font-body); }
 
         @keyframes sv2-rise { from { opacity:0; transform:translateY(54px) scale(0.95); } to { opacity:1; transform:translateY(0) scale(1); } }
         @keyframes sv2-pulse-ring { 0%,100% { transform:scale(1); opacity:0.7; } 50% { transform:scale(1.5); opacity:0; } }
@@ -336,7 +334,7 @@ export default function ServicesSection() {
           width: 54px; height: 54px; margin: 0 auto 16px; border-radius: 50%;
           background: #fff; border: 1.5px solid rgba(196,30,58,0.25);
           display: flex; align-items: center; justify-content: center;
-          font-family: 'Playfair Display', serif; font-weight: 800; font-size: 18px; color: #C41E3A;
+          font-family: var(--font-heading); font-weight: 800; font-size: 18px; color: #C41E3A;
           position: relative; z-index: 2; transition: all 0.4s cubic-bezier(0.16,1,0.3,1);
           box-shadow: 0 6px 18px rgba(17,17,17,0.06);
         }

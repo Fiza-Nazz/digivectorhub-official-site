@@ -243,12 +243,10 @@ export default function QuoteSection() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=JetBrains+Mono:wght@300;400;500&display=swap');
-
         .qs2, .qs2 *, .qs2 *::before, .qs2 *::after { box-sizing: border-box; }
-        .qs2 { font-family: 'Space Grotesk', sans-serif; }
-        .qs2-display { font-family: 'Playfair Display', serif; }
-        .qs2-mono { font-family: 'JetBrains Mono', monospace; }
+        .qs2 { font-family: var(--font-body); }
+        .qs2-display { font-family: var(--font-heading); }
+        .qs2-mono { font-family: var(--font-body); }
 
         @keyframes qs2-rise { from { opacity:0; transform:translateY(48px) scale(0.96); } to { opacity:1; transform:translateY(0) scale(1); } }
         @keyframes qs2-slide-r { from { opacity:0; transform:translateX(-40px); } to { opacity:1; transform:translateX(0); } }
@@ -277,9 +275,9 @@ export default function QuoteSection() {
         .qs2-feat:hover .qs2-feat-icon { background:linear-gradient(135deg,#C41E3A,#a01830); color:#fff; transform:scale(1.1) rotate(-5deg); }
         .qs2-feat:hover .qs2-feat-stat { color:#b8860b; }
         .qs2-feat-icon { width:44px; height:44px; border-radius:10px; background:rgba(196,30,58,0.1); color:#C41E3A; display:flex; align-items:center; justify-content:center; transition:all 0.4s cubic-bezier(0.16,1,0.3,1); flex-shrink:0; }
-        .qs2-feat-stat { font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:500; color:#999; letter-spacing:0.08em; transition:color 0.3s ease; }
+        .qs2-feat-stat { font-family:var(--font-body); font-size:11px; font-weight:500; color:#999; letter-spacing:0.08em; transition:color 0.3s ease; }
 
-        .qs2-input { width:100%; padding:14px 16px; font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:400; color:#111; background:#ffffff; border:1px solid rgba(17,17,17,0.14); transition:all 0.3s ease; outline:none; }
+        .qs2-input { width:100%; padding:14px 16px; font-family:var(--font-body); font-size:14px; font-weight:400; color:#111; background:#ffffff; border:1px solid rgba(17,17,17,0.14); transition:all 0.3s ease; outline:none; }
         .qs2-input::placeholder { color:rgba(17,17,17,0.32); }
         .qs2-input:focus { border-color:#C41E3A; background:#fffafa; box-shadow:0 0 0 4px rgba(196,30,58,0.1), 0 4px 20px rgba(196,30,58,0.06); transform:translateY(-1px); }
         .qs2-input:hover:not(:focus) { border-color:rgba(17,17,17,0.26); background:#fcfcfc; }
@@ -289,7 +287,7 @@ export default function QuoteSection() {
         .qs2-drop:hover { border-color:rgba(196,30,58,0.5); background:rgba(196,30,58,0.04); }
         .qs2-drop.dragging { border-color:#C41E3A; background:rgba(196,30,58,0.08); transform:scale(1.01); }
 
-        .qs2-btn { position:relative; overflow:hidden; width:100%; padding:18px; border:none; font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#fff; background:linear-gradient(135deg,#C41E3A 0%,#a01830 50%,#C41E3A 100%); background-size:200% 200%; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:10px; transition:all 0.35s cubic-bezier(0.16,1,0.3,1); }
+        .qs2-btn { position:relative; overflow:hidden; width:100%; padding:18px; border:none; font-family:var(--font-body); font-size:12px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#fff; background:linear-gradient(135deg,#C41E3A 0%,#a01830 50%,#C41E3A 100%); background-size:200% 200%; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:10px; transition:all 0.35s cubic-bezier(0.16,1,0.3,1); }
         .qs2-btn:hover:not(:disabled) { background-position:100% 0; transform:translateY(-3px); box-shadow:0 20px 50px rgba(196,30,58,0.35), 0 0 0 1px rgba(196,30,58,0.3); }
         .qs2-btn:active:not(:disabled) { transform:translateY(-1px); }
         .qs2-btn:disabled { opacity:0.5; cursor:not-allowed; }

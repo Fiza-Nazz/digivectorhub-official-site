@@ -819,13 +819,11 @@ export default function ContactUsPage() {
       </div>
 
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
-
         .font-display {
-          font-family: "Anton", "Inter", sans-serif;
+          font-family: var(--font-heading);
         }
         body {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
         }
 
         /* ============================ MESH BACKGROUND ============================ */
@@ -923,14 +921,14 @@ export default function ContactUsPage() {
           color: #1a1410;
         }
         .hero-line-thin {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
           font-weight: 200;
           letter-spacing: 0.08em;
           font-size: clamp(1.3rem, 3vw, 1.9rem);
           color: #4a3d38;
         }
         .hero-accent {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           letter-spacing: 0.005em;
           font-size: clamp(2.8rem, 6.5vw, 5rem);
@@ -952,7 +950,7 @@ export default function ContactUsPage() {
           text-align: center;
         }
         .stat-number-big {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: clamp(1.6rem, 3vw, 2.1rem);
           color: #1a1410;
         }
@@ -1147,7 +1145,7 @@ export default function ContactUsPage() {
           mask-composite: exclude;
         }
         .form-kicker {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
           font-size: 12px;
           font-weight: 800;
           letter-spacing: 0.24em;

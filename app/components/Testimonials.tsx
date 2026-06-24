@@ -52,10 +52,9 @@ export default function Testimonials() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap');
         .tm *, .tm *::before, .tm *::after { box-sizing: border-box; }
-        .tm { font-family: 'Space Grotesk', sans-serif; }
-        .tm-display { font-family: 'Playfair Display', serif; }
+        .tm { font-family: var(--font-body); }
+        .tm-display { font-family: var(--font-heading); }
         @keyframes tm-rise { from { opacity:0; transform:translateY(32px); } to { opacity:1; transform:translateY(0); } }
         .tm-reveal { opacity:0; }
         .tm-reveal.in { animation: tm-rise 0.8s cubic-bezier(0.16,1,0.3,1) forwards; }
@@ -63,7 +62,7 @@ export default function Testimonials() {
         .tm-pillar:hover { border-color:rgba(196,30,58,0.25); box-shadow:0 16px 40px rgba(17,17,17,0.08); }
         .tm-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:#eee; border:1px solid #eee; }
         .tm-stat { background:#fff; padding:32px 20px; text-align:center; }
-        .tm-stat-value { font-family:'Playfair Display',serif; font-size:clamp(32px,4vw,44px); font-weight:800; line-height:1; }
+        .tm-stat-value { font-family:var(--font-heading); font-size:clamp(32px,4vw,44px); font-weight:800; line-height:1; }
         .tm-stat-label { font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:#999; margin-top:8px; }
         .tm-cta { display:inline-flex; align-items:center; gap:8px; margin-top:32px; padding:14px 28px; background:linear-gradient(135deg,#C41E3A,#a01830); color:#fff; font-size:12px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; }
         .tm-cta:hover { opacity:0.92; }

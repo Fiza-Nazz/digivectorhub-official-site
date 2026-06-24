@@ -688,9 +688,7 @@ export default function PricingPage() {
       </section>
 
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
-
-        body { font-family: "Inter", sans-serif; }
+        body { font-family: var(--font-body); }
 
         /* ============================ MESH BACKGROUND ============================ */
         .mesh-blob {
@@ -765,11 +763,11 @@ export default function PricingPage() {
         /* ================================== HERO ================================= */
         .hero-heading { line-height: 0.96; }
         .heading-thin {
-          font-family: "Inter", sans-serif; font-weight: 200;
+          font-family: var(--font-body); font-weight: 200;
           letter-spacing: 0.1em; font-size: clamp(1.2rem,2.8vw,1.7rem); color: #4a3d38;
         }
         .heading-bold {
-          font-family: "Anton", sans-serif; font-weight: 400;
+          font-family: var(--font-heading); font-weight: 400;
           letter-spacing: 0.005em; font-size: clamp(2.6rem,6vw,4.2rem);
           background: linear-gradient(100deg, #c41e3a 10%, #7a1227 55%, #c41e3a 90%);
           background-size: 200% auto; -webkit-background-clip: text;
@@ -781,7 +779,7 @@ export default function PricingPage() {
         /* ================================ STAT STRIP ============================= */
         .stat-block { background: #fcfaf8; padding: 22px 16px; text-align: center; }
         .stat-number {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: clamp(1.5rem,2.6vw,1.9rem); color: #1a1410;
         }
         .stat-label {
@@ -811,7 +809,7 @@ export default function PricingPage() {
         /* ============================== SECTION HEADS ============================ */
         .section-eyebrow { display: flex; align-items: center; gap: 12px; }
         .section-eyebrow-num {
-          font-family: "Anton", sans-serif; font-size: 13px;
+          font-family: var(--font-heading); font-size: 13px;
           color: #c41e3a; letter-spacing: 0.05em;
         }
         .section-eyebrow-line { width: 28px; height: 1.5px; background: #c41e3a; }
@@ -820,7 +818,7 @@ export default function PricingPage() {
           text-transform: uppercase; color: #9a8a83;
         }
         .section-heading {
-          font-family: "Anton", sans-serif; font-weight: 400;
+          font-family: var(--font-heading); font-weight: 400;
           font-size: clamp(1.6rem,3.2vw,2.2rem);
           letter-spacing: 0.002em; color: #1a1410; line-height: 1.15;
         }
@@ -863,7 +861,7 @@ export default function PricingPage() {
         .stitch-cell-count { font-weight: 700; color: #1a1410; }
         .stitch-cell-size { font-weight: 300; color: #7a6962; }
         .stitch-cell-price {
-          font-family: "Anton", sans-serif; font-size: 16px;
+          font-family: var(--font-heading); font-size: 16px;
           color: #c41e3a; letter-spacing: 0.02em;
         }
 
@@ -931,7 +929,7 @@ export default function PricingPage() {
           display: flex; align-items: baseline; gap: 8px; margin-bottom: 18px;
         }
         .pricing-price {
-          font-family: "Anton", sans-serif; font-size: 2.4rem;
+          font-family: var(--font-heading); font-size: 2.4rem;
           color: #c41e3a; line-height: 1;
         }
         .pricing-unit {
@@ -1016,7 +1014,7 @@ export default function PricingPage() {
           text-transform: uppercase; color: #c9a24b; margin-bottom: 6px;
         }
         .custom-quote-title {
-          font-family: "Anton", sans-serif; font-size: clamp(1.2rem,2.4vw,1.6rem);
+          font-family: var(--font-heading); font-size: clamp(1.2rem,2.4vw,1.6rem);
           color: #1a1410; margin-bottom: 8px; line-height: 1.2;
         }
         .custom-quote-body {
@@ -1056,7 +1054,7 @@ export default function PricingPage() {
           clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
         }
         .note-index {
-          font-family: "Anton", sans-serif; font-size: 14px;
+          font-family: var(--font-heading); font-size: 14px;
           color: #c41e3a; flex-shrink: 0; margin-top: 1px;
         }
         .note-text {

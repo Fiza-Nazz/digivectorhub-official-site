@@ -640,10 +640,8 @@ export default function BlogPostPage() {
       </div>
 
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
-
         body {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
         }
 
         /* ============================ SCROLL PROGRESS ============================ */
@@ -781,7 +779,7 @@ export default function BlogPostPage() {
           color: #1a1410;
         }
         .heading-thin {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
           font-weight: 200;
           letter-spacing: 0.05em;
           font-size: clamp(1.1rem, 2.4vw, 1.5rem);
@@ -789,7 +787,7 @@ export default function BlogPostPage() {
           margin-bottom: 6px;
         }
         .heading-bold {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           letter-spacing: 0.002em;
           line-height: 1.02;
@@ -918,7 +916,7 @@ export default function BlogPostPage() {
           margin-bottom: 14px;
         }
         .section-eyebrow-num {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 13px;
           color: #c41e3a;
           letter-spacing: 0.05em;
@@ -936,7 +934,7 @@ export default function BlogPostPage() {
           color: #9a8a83;
         }
         .section-heading {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           font-size: clamp(1.5rem, 3vw, 2.1rem);
           letter-spacing: 0.002em;
@@ -1000,7 +998,7 @@ export default function BlogPostPage() {
         }
         .step-number {
           display: block;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 30px;
           color: #f0d4d4;
           -webkit-text-stroke: 1px #c41e3a;
@@ -1041,7 +1039,7 @@ export default function BlogPostPage() {
           background: rgba(255, 247, 244, 0.5);
         }
         .stitch-row-index {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 22px;
           color: #c41e3a;
           flex-shrink: 0;
@@ -1191,7 +1189,7 @@ export default function BlogPostPage() {
           mask-composite: exclude;
         }
         .closing-cta-title {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           font-size: clamp(1.3rem, 2.6vw, 1.7rem);
           color: white;
