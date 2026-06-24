@@ -17,7 +17,7 @@ const EMBROIDERY_TIERS = [
     stitchRange: "Up to 1,000 Stitches",
     price: "$1",
     unit: "per 1,000 stitches",
-    description: "Ideal for very small logos, monograms, and simple single-color designs.",
+    description: "Small monograms, basic text, and single-color icons under 1,000 stitches.",
     examples: ["Small monograms", "Basic text logos", "Simple icons under 2\""],
     delivery: "24h",
     revisions: "Free until approved",
@@ -26,11 +26,11 @@ const EMBROIDERY_TIERS = [
   {
     id: "left-chest",
     label: "Left Chest / Hat Logo",
-    badge: "Most Popular",
+    badge: "Common order",
     stitchRange: "5,000 – 8,000 Stitches",
     price: "$10",
     unit: "flat rate",
-    description: "Perfect for standard left-chest polo logos, hat fronts, and small cap designs — simple to moderately detailed.",
+    description: "Standard polo chest logos, hat fronts, and small cap designs with moderate detail.",
     examples: ["Left-chest polo logo", "Cap / hat front logo", "Name badge design", "Simple team crest"],
     delivery: "24h",
     revisions: "Free until approved",
@@ -38,12 +38,12 @@ const EMBROIDERY_TIERS = [
   },
   {
     id: "jacket-simple",
-    label: "Jacket / Bag Logo — Simple",
+    label: "Jacket / Bag Logo (Simple)",
     badge: null,
     stitchRange: "8\" × 8\" design area",
     price: "$15",
     unit: "flat rate",
-    description: "Standard back-of-jacket or bag logos with clean lines and moderate color count.",
+    description: "Back-of-jacket or bag logos with clean lines and a moderate color count.",
     examples: ["Back jacket logo", "Bag / backpack logo", "Uniform back design", "Simple team name + crest"],
     delivery: "24h",
     revisions: "Free until approved",
@@ -51,12 +51,12 @@ const EMBROIDERY_TIERS = [
   },
   {
     id: "jacket-complex",
-    label: "Jacket / Bag Logo — Complex",
-    badge: "Premium",
+    label: "Jacket / Bag Logo (Complex)",
+    badge: "Quote first",
     stitchRange: "8\" × 8\" and above",
     price: "$15+",
     unit: "custom quote",
-    description: "Highly detailed, multi-color, or large-area designs with gradients, fine lettering, or photorealistic elements.",
+    description: "Large, multi-color, or detailed designs with gradients, fine text, or photo-style elements.",
     examples: ["Detailed mascot logos", "Multi-color crests", "Photo-stitch portraits", "Large sleeve / full-back designs"],
     delivery: "24–48h",
     revisions: "Free until approved",
@@ -72,7 +72,7 @@ const VECTOR_TIERS = [
     complexity: "Low Complexity",
     price: "$10",
     unit: "flat rate",
-    description: "Clean, straightforward logos with minimal shapes, solid fills, and basic typography.",
+    description: "Straightforward logos with minimal shapes, solid fills, and basic type.",
     examples: ["Wordmark logos", "Basic icon + text", "Single-color marks", "Simple geometric logos"],
     formats: "AI, EPS, SVG, PDF",
     delivery: "24h",
@@ -81,11 +81,11 @@ const VECTOR_TIERS = [
   {
     id: "vector-medium",
     label: "Medium Logo",
-    badge: "Most Requested",
+    badge: "Common order",
     complexity: "Moderate Complexity",
     price: "$15 – $20",
     unit: "flat rate",
-    description: "Multi-element logos with layered shapes, color separations, and moderate detail — the most common request.",
+    description: "Logos with multiple elements, color separations, and moderate path work.",
     examples: ["Brand logos with icons", "Multi-color team logos", "Badge / seal designs", "Illustrated marks"],
     formats: "AI, EPS, SVG, PDF, CDR",
     delivery: "24h",
@@ -94,11 +94,11 @@ const VECTOR_TIERS = [
   {
     id: "vector-complex",
     label: "Complex Artwork",
-    badge: "Advanced",
+    badge: "Detailed work",
     complexity: "High Complexity",
     price: "$25 – $35",
     unit: "flat rate",
-    description: "Highly detailed illustrations, intricate hand-drawn recreations, or logos requiring extensive path work and color accuracy.",
+    description: "Detailed illustrations, hand-drawn recreations, or logos that need extensive path work.",
     examples: ["Detailed mascot illustrations", "Vintage / retro badge artwork", "Coat of arms / crests", "Photo-to-vector recreation"],
     formats: "AI, EPS, SVG, PDF, CDR, DXF",
     delivery: "24–48h",
@@ -113,8 +113,8 @@ const TRUST_POINTS = [
         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
       </svg>
     ),
-    title: "No Hidden Fees",
-    body: "Price quoted is price paid. No surprises at checkout.",
+    title: "Quoted Price Sticks",
+    body: "What we quote is what you pay. No add-ons after the job starts.",
   },
   {
     icon: (
@@ -123,7 +123,7 @@ const TRUST_POINTS = [
       </svg>
     ),
     title: "Fast Turnaround",
-    body: `Most orders delivered within ${SITE_STATS.turnaroundHours} hours.`,
+    body: `Most orders are delivered within ${SITE_STATS.turnaroundHours} hours.`,
   },
   {
     icon: (
@@ -132,7 +132,7 @@ const TRUST_POINTS = [
       </svg>
     ),
     title: "Revisions Included",
-    body: "Every order includes revisions until you're fully satisfied.",
+    body: "We adjust the file at no charge until you approve it.",
   },
   {
     icon: (
@@ -140,8 +140,8 @@ const TRUST_POINTS = [
         <path d="M8 12h8M12 8v8m9-4a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
       </svg>
     ),
-    title: "Custom Quotes Available",
-    body: "Complex or bulk orders? Chat with us for a tailored price.",
+    title: "Custom Quotes",
+    body: "Bulk or unusual jobs? Send the file and we quote it before work begins.",
   },
 ];
 
@@ -426,17 +426,17 @@ export default function PricingPage() {
         >
           <span className="eyebrow-badge">
             <span className="eyebrow-dot" />
-            Transparent Pricing
+            Pricing
           </span>
 
           <h1 className="hero-heading mt-6">
-            <span className="heading-thin block">SIMPLE,</span>
-            <span className="heading-bold block">HONEST PRICING</span>
+            <span className="heading-thin block">STRAIGHTFORWARD</span>
+            <span className="heading-bold block">PRICING</span>
           </h1>
 
-          <p className="mx-auto mt-5 max-w-lg text-[15px] font-light leading-relaxed text-[#7A6962]">
-            No hidden fees. No surprise quotes. Every price below is what you pay —
-            based on design complexity and stitch count, not guesswork.
+          <p className="mx-auto mt-5 max-w-lg text-[15px] font-normal leading-relaxed text-[#7A6962]">
+            The rates below are what we quote before work starts. Embroidery pricing follows stitch count
+            and design size. Vector pricing follows how complex the artwork is.
           </p>
 
           {/* Stat strip */}
@@ -452,7 +452,7 @@ export default function PricingPage() {
             </div>
             <div className="stat-block">
               <p className="stat-number">{clientsStat}+</p>
-              <p className="stat-label">Happy Clients</p>
+              <p className="stat-label">Businesses Served</p>
             </div>
           </div>
         </div>
@@ -497,15 +497,14 @@ export default function PricingPage() {
           {activeTab === "embroidery" && (
             <div className="mt-12">
               <Reveal className="text-center mb-10">
-                <div className="section-eyebrow justify-center">
-                  <span className="section-eyebrow-num">01</span>
-                  <span className="section-eyebrow-line" />
-                  <span className="section-eyebrow-label">Embroidery Digitizing</span>
-                </div>
-                <h2 className="section-heading mt-3">Priced by Size & Complexity</h2>
-                <p className="mx-auto mt-3 max-w-lg text-[13.5px] font-light leading-relaxed text-[#7A6962]">
-                  All embroidery pricing is based on final stitch count. The table below gives
-                  you a clear starting point — final price is confirmed before we begin.
+                <span className="eyebrow-badge">
+                  <span className="eyebrow-dot" />
+                  Embroidery Digitizing
+                </span>
+                <h2 className="section-heading mt-4">Priced by Size and Complexity</h2>
+                <p className="mx-auto mt-3 max-w-lg text-[13.5px] font-normal leading-relaxed text-[#7A6962]">
+                  Embroidery rates follow the final stitch count. Use the table and cards below as a
+                  starting point. We confirm the exact price before we begin.
                 </p>
               </Reveal>
 
@@ -565,15 +564,14 @@ export default function PricingPage() {
           {activeTab === "vector" && (
             <div className="mt-12">
               <Reveal className="text-center mb-10">
-                <div className="section-eyebrow justify-center">
-                  <span className="section-eyebrow-num">02</span>
-                  <span className="section-eyebrow-line" />
-                  <span className="section-eyebrow-label">Vector Art Conversion</span>
-                </div>
-                <h2 className="section-heading mt-3">Priced by Design Complexity</h2>
-                <p className="mx-auto mt-3 max-w-lg text-[13.5px] font-light leading-relaxed text-[#7A6962]">
-                  Vector pricing is based on path complexity and color count. All files
-                  are hand-traced — never auto-converted — for clean, production-ready output.
+                <span className="eyebrow-badge">
+                  <span className="eyebrow-dot" />
+                  Vector Art Conversion
+                </span>
+                <h2 className="section-heading mt-4">Priced by Design Complexity</h2>
+                <p className="mx-auto mt-3 max-w-lg text-[13.5px] font-normal leading-relaxed text-[#7A6962]">
+                  Vector rates depend on path count and color separations. Every file is hand-traced,
+                  not auto-converted, so the artwork stays clean at any size.
                 </p>
               </Reveal>
 
@@ -638,8 +636,8 @@ export default function PricingPage() {
                     Not Sure What Category You&apos;re In?
                   </h3>
                   <p className="custom-quote-body">
-                    Send your design and our team will review it, confirm the complexity tier,
-                    and give you an exact price before any work begins.
+                    Send your design. We will review it, confirm the tier, and quote an exact price
+                    before any work begins.
                   </p>
                 </div>
                 <Link href="/contact-us" className="cta-button group flex-shrink-0">
@@ -666,12 +664,11 @@ export default function PricingPage() {
               notesReveal.visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
             }`}
           >
-            <div className="section-eyebrow">
-              <span className="section-eyebrow-num">Note</span>
-              <span className="section-eyebrow-line" />
-              <span className="section-eyebrow-label">Before You Order</span>
-            </div>
-            <h2 className="section-heading mt-3">Good to Know</h2>
+            <span className="eyebrow-badge">
+              <span className="eyebrow-dot" />
+              Before You Order
+            </span>
+            <h2 className="section-heading mt-4">Good to Know</h2>
           </div>
 
           <div className="notes-list mt-8">

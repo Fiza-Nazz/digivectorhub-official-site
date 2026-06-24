@@ -3,14 +3,14 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { isValidEmail, submitContactForm } from "@/lib/submit-contact";
 import { PRICING_FROM } from "@/lib/pricing";
-import { SITE_STATS } from "@/lib/site-data";
+import { BUSINESS, SITE_STATS } from "@/lib/site-data";
 
 const FEATURES = [
-  { title: "Premium Quality", description: "Expert digitization with stitch-perfect, machine-ready craftsmanship", icon: "quality", stat: SITE_STATS.satisfactionLabel },
-  { title: "Fast Turnaround", description: `Most projects delivered within ${SITE_STATS.turnaroundHours} hours`, icon: "speed", stat: SITE_STATS.turnaroundLabel.toUpperCase() },
-  { title: "Free Revisions", description: "Revisions included until your design is approved", icon: "revisions", stat: "Free" },
-  { title: "Easy Upload", description: "Drag-and-drop your artwork — JPG, PNG, PDF, AI, EPS & more", icon: "upload", stat: "10MB" },
-  { title: "24/7 Support", description: "Reach us anytime at support@digivectorhub.us or (510) 836-6100", icon: "support", stat: "24/7" },
+  { title: "Checked Before Delivery", description: "Every file is opened and reviewed by a digitizer before we send it", icon: "quality", stat: SITE_STATS.satisfactionLabel },
+  { title: "Fast Turnaround", description: `Most standard orders are done within ${SITE_STATS.turnaroundHours} hours`, icon: "speed", stat: SITE_STATS.turnaroundLabel.toUpperCase() },
+  { title: "Free Revisions", description: "We revise the file at no extra charge until you approve it", icon: "revisions", stat: "Free" },
+  { title: "Easy Upload", description: "Drag and drop JPG, PNG, PDF, AI, EPS, and more", icon: "upload", stat: "10MB" },
+  { title: "24/7 Support", description: `Reach us at ${BUSINESS.email} or ${BUSINESS.phone}`, icon: "support", stat: "24/7" },
 ] as const;
 
 const QUOTE_STATS = [
@@ -362,21 +362,20 @@ export default function QuoteSection() {
               <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#C41E3A", display: "inline-block", position: "relative" }}>
                 <span style={{ position: "absolute", inset: "-4px", borderRadius: "50%", border: "1px solid #C41E3A", animation: "qs2-pulse-ring 2s infinite" }} />
               </span>
-              <span className="qs2-mono" style={{ fontSize: "10px", fontWeight: 500, letterSpacing: "0.2em", color: "#C41E3A", textTransform: "uppercase" }}>Premium Digitizing Studio</span>
+              <span className="qs2-mono" style={{ fontSize: "10px", fontWeight: 500, letterSpacing: "0.2em", color: "#C41E3A", textTransform: "uppercase" }}>California Digitizing Studio</span>
             </div>
 
             <h2 id="quote-h" className="qs2-display" style={{ fontSize: "clamp(42px,6vw,74px)", fontWeight: 900, lineHeight: 1.0, letterSpacing: "-0.03em", color: "#111111", marginBottom: "10px" }}>
-              Start Your
+              Request a
             </h2>
             <h2 className="qs2-display" style={{ fontSize: "clamp(42px,6vw,74px)", fontWeight: 900, lineHeight: 1.0, letterSpacing: "-0.03em", marginBottom: "28px" }}>
-              <span style={{ color: "transparent", WebkitTextStroke: "1.5px rgba(196,30,58,0.6)" }}>Design</span>
-              <span style={{ color: "#C41E3A" }}> Journey</span>
+              <span style={{ color: "#C41E3A" }}>Free Quote</span>
             </h2>
 
             <div style={{ width: "60px", height: "2px", background: "linear-gradient(90deg,#C41E3A,#D4AF37)", margin: "0 auto 28px", animation: "qs2-line-draw 1.2s 0.3s both" }} />
 
-            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.70)", fontWeight: 300, maxWidth: "560px", margin: "0 auto" }}>
-              Upload your artwork. Choose your service. Let our craftsmen transform it into a masterpiece within hours.
+            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.70)", fontWeight: 400, maxWidth: "560px", margin: "0 auto" }}>
+              Upload your art, pick a service, and we will send back a file ready for your machine. Most standard orders are done within 24 hours.
             </p>
           </div>
 
@@ -391,7 +390,7 @@ export default function QuoteSection() {
                 </h3>
                 <div style={{ display: "flex", alignItems: "center", gap: "12px", marginTop: "16px" }}>
                   <div style={{ height: "1px", width: "48px", background: "linear-gradient(90deg,#D4AF37,transparent)" }} />
-                  <span className="qs2-mono" style={{ fontSize: "10px", color: "rgba(184,134,11,0.8)", letterSpacing: "0.15em" }}>FIVE PILLARS OF EXCELLENCE</span>
+                  <span className="qs2-mono" style={{ fontSize: "10px", color: "rgba(184,134,11,0.8)", letterSpacing: "0.15em" }}>WHAT YOU CAN EXPECT</span>
                 </div>
               </div>
 
@@ -484,7 +483,7 @@ export default function QuoteSection() {
                           </div>
                           <div>
                             <label htmlFor="f-phone" className="qs2-label">Phone</label>
-                            <input id="f-phone" name="phone" type="tel" placeholder="(510) 836-6100" value={form.phone} onChange={handleFieldChange("phone")} className="qs2-input" />
+                            <input id="f-phone" name="phone" type="tel" placeholder={BUSINESS.phone} value={form.phone} onChange={handleFieldChange("phone")} className="qs2-input" />
                           </div>
                         </div>
 
@@ -517,7 +516,7 @@ export default function QuoteSection() {
                               </svg>
                             </div>
                             <p style={{ fontSize: "14px", fontWeight: 600, color: "rgba(17,17,17,0.8)", marginBottom: "4px" }}>Drop files or click to upload</p>
-                            <p className="qs2-mono" style={{ fontSize: "11px", color: "rgba(17,17,17,0.4)", letterSpacing: "0.06em" }}>JPG · PNG · PDF · AI · EPS · DST · PES · max {MAX_FILE_SIZE_MB}MB</p>
+                            <p className="qs2-mono" style={{ fontSize: "11px", color: "rgba(17,17,17,0.4)", letterSpacing: "0.06em" }}>JPG, PNG, PDF, AI, EPS, DST, PES. Max {MAX_FILE_SIZE_MB}MB</p>
                             <input ref={fileInputRef} id="f-files" name="files" type="file" accept={ACCEPTED_FILE_TYPES} multiple onChange={e => addFiles(e.target.files)} style={{ display: "none" }} />
                           </div>
 

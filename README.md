@@ -281,10 +281,10 @@ Three forms submit to `/api/contact` via `submitContactForm()`:
 |---|---|
 | **Business Name** | DigiVector Hub |
 | **Location** | Fremont, California, USA |
-| **Phone** | [(510) 836-6100](tel:+15108366100) |
+| **Phone** | [+1 (913) 899-5840](tel:+19138995840) |
 | **Email** | [support@digivectorhub.us](mailto:support@digivectorhub.us) |
 | **Support Hours** | 24 / 7 |
-| **Founded** | 2018 |
+| **Founded** | 2022 |
 | **Designs Delivered** | 2,000+ |
 | **Client Satisfaction** | 98% |
 | **Happy Clients** | 500+ |

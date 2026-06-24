@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect, useRef, useCallback } from "react";
 import { PRICING_FROM } from "@/lib/pricing";
+import { BUSINESS } from "@/lib/site-data";
 
 /* ============================================================
    NAV DATA
@@ -39,21 +40,21 @@ const NAV: NavItem[] = [
         label: "Embroidery Digitizing",
         href: "/embroidery-digitizing",
         tag: PRICING_FROM.embroideryTag,
-        desc: "DST · PES · EXP · JEF · VP3",
+        desc: "DST, PES, EXP, JEF, VP3",
         icon: SERVICES_ICON("M12 2a9 9 0 110 18A9 9 0 0112 2zm0 0v18M2 12h20M4.22 4.22l15.56 15.56M19.78 4.22L4.22 19.78"),
       },
       {
         label: "Vector Art Conversion",
         href: "/vector-art",
         tag: PRICING_FROM.vectorTag,
-        desc: "AI · EPS · SVG · PDF formats",
+        desc: "AI, EPS, SVG, PDF formats",
         icon: SERVICES_ICON("M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"),
       },
       {
         label: "Custom Patches",
         href: "/patches",
         tag: PRICING_FROM.patchesTag,
-        desc: "Iron-on · Sew-on · Velcro · PVC",
+        desc: "Iron-on, sew-on, Velcro, PVC",
         icon: SERVICES_ICON("M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"),
       },
     ],
@@ -500,7 +501,7 @@ export default function Navbar() {
         }}>
 
           {/* ══ LOGO ══ */}
-          <Link href="/" aria-label="DigiVector Hub — Home" style={{ textDecoration: "none", flexShrink: 0 }}>
+          <Link href="/" aria-label="DigiVector Hub home" style={{ textDecoration: "none", flexShrink: 0 }}>
             <div className="nb-logo-wrap">
               {/* Accent corner-cut indicator */}
               <span aria-hidden="true" style={{
@@ -618,14 +619,14 @@ export default function Navbar() {
           <div style={{ display: "flex", alignItems: "center", gap: 10, flexShrink: 0 }}>
 
             {/* Phone */}
-            <a href="tel:+15108366100" className="nb-phone nb-desktop-only" aria-label="Call us">
+            <a href={BUSINESS.phoneHref} className="nb-phone nb-desktop-only" aria-label="Call us">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path
                   d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.5 12 19.79 19.79 0 011.43 3.4 2 2 0 013.42 1.22h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 9a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"
                   stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"
                 />
               </svg>
-              (510) 836-6100
+              {BUSINESS.phone}
             </a>
 
             {/* CTA */}
@@ -860,7 +861,7 @@ export default function Navbar() {
           </Link>
 
           <a
-            href="tel:+15108366100"
+            href={BUSINESS.phoneHref}
             style={{
               display: "flex", alignItems: "center", justifyContent: "center", gap: 8,
               padding: "13px 24px",
@@ -875,7 +876,7 @@ export default function Navbar() {
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.5 12 19.79 19.79 0 011.43 3.4 2 2 0 013.42 1.22h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 9a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            (510) 836-6100
+            {BUSINESS.phone}
           </a>
 
           {/* Email + Social row */}

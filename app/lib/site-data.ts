@@ -1,12 +1,12 @@
 export const BUSINESS = {
   name: "DigiVector Hub",
-  phone: "(510) 836-6100",
-  phoneHref: "tel:+15108366100",
+  phone: "+1 (913) 899-5840",
+  phoneHref: "tel:+19138995840",
   email: "support@digivectorhub.us",
   emailHref: "mailto:support@digivectorhub.us",
   address: "Fremont, California, USA",
   locationShort: "Fremont, CA",
-  foundedYear: 2018,
+  foundedYear: 2022,
   hours: "24 / 7 Support",
 } as const;
 
@@ -20,8 +20,8 @@ export const SITE_STATS = {
   clientsLabel: "500+",
   turnaroundHours: 24,
   turnaroundLabel: "24h",
-  yearsExperience: 7,
-  yearsLabel: "7+",
+  yearsExperience: 4,
+  yearsLabel: "4+",
   vectorFormats: 6,
   patchTypes: 4,
   backingOptions: 6,
@@ -29,23 +29,23 @@ export const SITE_STATS = {
 
 export const TRUST_PILLARS = [
   {
-    title: "Stitch-Perfect Digitizing",
-    body: "Clean underlay, proper density, and files tested before delivery — ready for production runs.",
+    title: "Embroidery Digitizing",
+    body: "We set underlay, density, and pull compensation so the design runs on your machine without constant thread breaks.",
     service: "Embroidery Digitizing",
   },
   {
-    title: "Scalable Vector Art",
-    body: "Layered, editable vector files built for print, embroidery, signage, and web use.",
-    service: "Vector Art Conversion",
+    title: "Vector Conversion",
+    body: "Logos come back in AI, EPS, SVG, and PDF with layers and colors separated for your print shop or supplier.",
+    service: "Vector Art",
   },
   {
-    title: "Custom Patch Production",
-    body: "Digitizing, borders, backing options, and bulk-ready files for embroidered and PVC patches.",
+    title: "Custom Patches",
+    body: "Patch orders include digitized stitch files and a PNG proof so you can sign off before anything is stitched.",
     service: "Custom Patches",
   },
   {
     title: "24-Hour Turnaround",
-    body: "Standard orders delivered within 24 hours with free revisions until you approve the file.",
+    body: "Standard orders are turned around within 24 hours. Revisions stay free until you approve the file.",
     service: "All Services",
   },
 ] as const;

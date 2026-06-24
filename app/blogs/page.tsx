@@ -35,32 +35,32 @@ const LEARNING_STEPS = [
   {
     num: "01",
     title: "Understand Fabric & Thread Behavior",
-    body: "Before touching software, learn how different fabrics — cotton, denim, fleece, leather — react to needle tension and stitch density. Digitizing is not just tracing an image; it's predicting how thread will sit on a moving, stretching surface.",
+    body: "Before you open software, learn how cotton, denim, fleece, and leather react to needle tension and stitch density. Digitizing is not tracing an image. You are planning how thread will sit on fabric that moves and stretches under the needle.",
   },
   {
     num: "02",
     title: "Learn Your Digitizing Software",
-    body: "Pick one professional tool (Wilcom, Hatch, or Embird are industry standards) and learn it deeply rather than skimming five tools shallowly. Master point placement, underlay settings, and pull compensation first.",
+    body: "Pick one professional tool (Wilcom, Hatch, or Embird are common in the trade) and learn it well instead of skimming several at once. Start with point placement, underlay settings, and pull compensation.",
   },
   {
     num: "03",
     title: "Study Stitch Types & When to Use Them",
-    body: "Satin, fill, and running stitches each behave differently at different sizes. A logo's small text needs different settings than a large jacket-back design. This single skill separates amateurs from professionals.",
+    body: "Satin, fill, and running stitches behave differently at different sizes. Small text on a cap needs different settings than a large jacket-back logo. Getting this right is what separates beginners from working digitizers.",
   },
   {
     num: "04",
     title: "Digitize Simple Shapes First",
-    body: "Start with single-color, low-detail logos — a basic wordmark or icon. Resist the urge to digitize a photorealistic portrait on day one. Build muscle memory with circles, letters, and simple borders.",
+    body: "Start with single-color, low-detail logos like a basic wordmark or icon. Do not jump to a photorealistic portrait on day one. Build your eye with circles, letters, and simple borders.",
   },
   {
     num: "05",
     title: "Test-Stitch on Real Fabric",
-    body: "A design that looks perfect on screen can pucker, gap, or break thread on actual fabric. Run physical test stitches on scrap material before calling any digitized file production-ready.",
+    body: "A design that looks fine on screen can pucker, gap, or break thread on actual fabric. Run test stitches on scrap material before you call any file finished.",
   },
   {
     num: "06",
     title: "Take Paid Practice Projects",
-    body: "Offer discounted or free digitizing to local businesses, sports teams, or Etsy sellers in exchange for honest feedback and portfolio pieces. Real client constraints teach faster than tutorials.",
+    body: "Offer discounted or free digitizing to local businesses, sports teams, or Etsy sellers in exchange for honest feedback and portfolio pieces. Real client jobs teach faster than tutorials alone.",
   },
 ];
 
@@ -68,22 +68,22 @@ const STITCH_TYPES = [
   {
     name: "Running Stitch",
     use: "Fine outlines, lettering, light details",
-    detail: "A single line of thread that follows a path — fast to stitch, ideal for delicate linework and text under 5mm.",
+    detail: "A single line of thread that follows a path. Fast to sew and good for thin linework and text under 5mm.",
   },
   {
     name: "Satin Stitch",
     use: "Borders, letters, narrow shapes",
-    detail: "Dense, parallel stitches that create a glossy, raised finish. Best for shapes under roughly 10mm wide.",
+    detail: "Dense parallel stitches that give a raised, glossy look. Best for shapes roughly 10mm wide or less.",
   },
   {
     name: "Fill Stitch",
     use: "Large solid areas, backgrounds",
-    detail: "A tatami-style pattern that covers broad surfaces efficiently while resisting puckering on stretch fabric.",
+    detail: "A tatami-style pattern that covers broad areas efficiently and helps reduce puckering on stretch fabric.",
   },
   {
     name: "Tatami Variation",
     use: "Textured fills, shading effects",
-    detail: "Angled or patterned fill variants that simulate texture, shadow, or gradient within a single color block.",
+    detail: "Angled or patterned fill options that add texture, shadow, or gradient within one color block.",
   },
 ];
 
@@ -98,7 +98,7 @@ const MISTAKES = [
   },
   {
     title: "Overcomplicating Small Text",
-    body: "Lettering below 4–5mm rarely survives satin stitching cleanly. Simplify fonts before digitizing tiny text.",
+    body: "Lettering below 4 to 5mm rarely survives satin stitching cleanly. Simplify fonts before digitizing tiny text.",
   },
   {
     title: "Skipping Test Stitches",
@@ -109,23 +109,23 @@ const MISTAKES = [
 const FAQS = [
   {
     q: "How long does it take to become a professional embroidery digitizer?",
-    a: "Most beginners reach a comfortable working speed within 3–6 months of consistent practice, though true mastery of complex designs — gradients, photo-stitch, multi-fabric projects — can take 1–2 years of hands-on client work.",
+    a: "Most beginners reach a comfortable working speed within 3 to 6 months of regular practice. Complex work like gradients, photo-stitch, and multi-fabric jobs usually takes 1 to 2 years of hands-on client experience.",
   },
   {
     q: "Do I need to know how to sew or embroider by hand first?",
-    a: "It helps but isn't mandatory. Understanding how thread behaves on fabric — tension, pull, density — matters more than manual embroidery experience. Many digitizers learn entirely through software and test-stitching.",
+    a: "It helps but is not required. What matters more is understanding how thread behaves on fabric: tension, pull, and density. Many digitizers learn entirely through software and test-stitching.",
   },
   {
     q: "What software should an absolute beginner start with?",
-    a: "Embird and Hatch are commonly recommended for beginners due to their gentler learning curves, while Wilcom is the industry standard for advanced commercial work once fundamentals are solid.",
+    a: "Embird and Hatch are popular starting points because the learning curve is gentler. Wilcom is widely used for advanced commercial work once your basics are solid.",
   },
   {
     q: "Can embroidery digitizing be a full-time freelance career?",
-    a: "Yes. Many digitizers work entirely freelance, serving embroidery shops, apparel brands, and print-on-demand sellers who need digitized files but don't have in-house digitizing capability.",
+    a: "Yes. Many digitizers work freelance full time, serving embroidery shops, apparel brands, and print-on-demand sellers who need files but do not digitize in-house.",
   },
   {
     q: "What's the biggest difference between vector art and digitizing?",
-    a: "Vector art creates scalable line and shape data for printing or cutting. Digitizing converts artwork into an actual stitch-by-stitch instruction file that a physical embroidery machine reads and executes.",
+    a: "Vector art creates scalable shapes for printing or cutting. Digitizing converts artwork into stitch-by-stitch instructions that an embroidery machine reads and sews.",
   },
 ];
 
@@ -345,7 +345,7 @@ export default function BlogPostPage() {
               />
               <div className="hero-image-caption">
                 <span className="caption-dot" />
-                From sketch to stitch file — the complete digitizing workflow
+                From artwork to stitch file: how the digitizing process works
               </div>
             </div>
           </Reveal>
@@ -360,11 +360,11 @@ export default function BlogPostPage() {
             {/* Intro */}
             <Reveal>
               <p className="lead-paragraph">
-                Embroidery digitizing turns flat artwork into a language a sewing machine can actually
-                execute — a precise sequence of stitch points, densities, and thread paths. It is part
-                craft, part engineering, and in 2026 it remains one of the most in-demand freelance skills
-                in the apparel and merchandise industry. This guide walks you from absolute zero to your
-                first paid digitizing project.
+                Embroidery digitizing turns your artwork into a stitch file an embroidery machine can run.
+                You set stitch points, density, and thread paths so the design sews out cleanly on fabric.
+                It is skilled work, and in 2026 there is still strong demand from apparel brands, shops,
+                and merchandise sellers. This guide covers how to start from scratch and land your first
+                paid job.
               </p>
             </Reveal>
 
@@ -374,16 +374,15 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="01" label="The Fundamentals" />
                 <h2 className="section-heading">What Is Embroidery Digitizing?</h2>
                 <p className="body-text">
-                  Embroidery digitizing is the process of converting a piece of artwork — a logo, a
-                  monogram, a photo — into a digital stitch file that an embroidery machine can read.
-                  Unlike printing or vector tracing, digitizing requires you to think in stitches: where
-                  the needle enters, in what direction thread travels, how dense each fill needs to be,
-                  and in what order each color block stitches out.
+                  Embroidery digitizing converts artwork (a logo, monogram, or photo) into a digital file
+                  an embroidery machine can read. Unlike printing or simple vector tracing, you work in
+                  stitches: where the needle goes in, which way the thread runs, how dense each area
+                  should be, and the order colors sew out.
                 </p>
                 <p className="body-text">
-                  A digitizer doesn&apos;t just trace shapes — they make hundreds of small engineering
-                  decisions that determine whether a finished design lies flat, holds its color blocks
-                  cleanly, and survives repeated washing without warping.
+                  A good digitizer does more than trace shapes. You make hundreds of small decisions that
+                  affect whether the design lies flat, holds clean edges, and survives washing without
+                  puckering.
                 </p>
               </Reveal>
             </section>
@@ -394,17 +393,16 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="02" label="The Opportunity" />
                 <h2 className="section-heading">Why Learn This Skill in 2026</h2>
                 <p className="body-text">
-                  Demand for digitizing has grown alongside the rise of print-on-demand apparel,
-                  small-batch streetwear brands, and custom team merchandise. Most embroidery shops do
-                  not digitize in-house — they outsource to freelance specialists. That gap is where
-                  beginners build a sustainable income stream, often working remotely for clients across
-                  multiple countries.
+                  Demand for digitizing keeps growing with print-on-demand apparel, small streetwear
+                  lines, and custom team merchandise. Many embroidery shops do not digitize in-house.
+                  They send work to freelancers. That is where beginners can build steady income, often
+                  working remotely for clients in different states or countries.
                 </p>
                 <ul className="bullet-list">
-                  <li>Low equipment cost to start — a computer and digitizing software is enough.</li>
-                  <li>Remote-friendly work that scales globally through freelance platforms.</li>
-                  <li>Recurring demand from apparel brands, sports teams, and patch makers.</li>
-                  <li>A skill that compounds — faster turnaround and cleaner files command higher rates.</li>
+                  <li>Low startup cost: a computer and digitizing software is enough to begin.</li>
+                  <li>Work you can do from home and sell to clients anywhere.</li>
+                  <li>Steady demand from apparel brands, sports teams, and patch companies.</li>
+                  <li>Experience pays off: faster turnaround and cleaner files mean better rates.</li>
                 </ul>
               </Reveal>
             </section>
@@ -415,15 +413,15 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="03" label="Getting Equipped" />
                 <h2 className="section-heading">Tools &amp; Software You Need</h2>
                 <p className="body-text">
-                  You do not need an embroidery machine to start digitizing — you need digitizing
-                  software and, eventually, access to a machine or a local shop for test stitches.
-                  Industry-standard tools include Wilcom Embroidery Studio, Hatch Digitizer, Embird, and
-                  Brother PE-Design. Each reads and writes common stitch formats like DST, PES, EXP, and JEF.
+                  You do not need your own embroidery machine to start. You need digitizing software and,
+                  eventually, a way to test on fabric (your own machine or a local shop). Industry tools
+                  include Wilcom Embroidery Studio, Hatch Digitizer, Embird, and Brother PE-Design. They
+                  read and write common formats like DST, PES, EXP, and JEF.
                 </p>
                 <p className="body-text">
-                  Beginners typically start with a free trial or a lower-cost tool like Embird to learn
-                  the core logic — underlay, pull compensation, stitch sequencing — before investing in a
-                  professional license once they&apos;re taking paid work.
+                  Most beginners start with a trial or a lower-cost option like Embird to learn underlay,
+                  pull compensation, and stitch order before buying a full professional license for paid
+                  client work.
                 </p>
               </Reveal>
             </section>
@@ -434,10 +432,10 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="04" label="Skill Foundations" />
                 <h2 className="section-heading">Core Skills to Master</h2>
                 <p className="body-text">
-                  Strong digitizers are built on four pillars: understanding stitch types, controlling
-                  density and underlay, managing pull compensation for fabric stretch, and sequencing
-                  colors to minimize thread trims and machine stops. Each of these is a deep skill on its
-                  own, refined over dozens of real projects rather than memorized in a single sitting.
+                  Strong digitizers build on four basics: knowing stitch types, controlling density and
+                  underlay, adjusting for fabric stretch (pull compensation), and planning color order to
+                  cut thread trims and machine stops. Each skill takes real projects to develop, not one
+                  afternoon of study.
                 </p>
               </Reveal>
             </section>
@@ -448,8 +446,8 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="05" label="The Roadmap" />
                 <h2 className="section-heading">Step-by-Step Learning Path</h2>
                 <p className="body-text">
-                  Follow this sequence rather than jumping straight to complex designs. Each step builds
-                  the judgment the next one depends on.
+                  Follow this order instead of jumping straight to complex designs. Each step builds the
+                  judgment the next one depends on.
                 </p>
               </Reveal>
 
@@ -473,8 +471,8 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="06" label="Technical Reference" />
                 <h2 className="section-heading">Understanding Stitch Types</h2>
                 <p className="body-text">
-                  Every digitized design is built from a combination of these core stitch types. Choosing
-                  the right one for each shape is the single highest-leverage decision you&apos;ll make.
+                  Every digitized design uses a mix of these stitch types. Picking the right one for each
+                  shape is one of the most important calls you will make.
                 </p>
               </Reveal>
 
@@ -532,16 +530,14 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="08" label="Getting Hired" />
                 <h2 className="section-heading">Building Your Portfolio</h2>
                 <p className="body-text">
-                  Clients hire based on what they can see, not what you claim to know. Digitize a range of
-                  10–15 sample designs across different categories — wordmark logos, sports team crests,
-                  monograms, and a few detailed multi-color pieces. Photograph or film the actual stitched
-                  result on fabric, not just the on-screen preview; physical proof builds trust faster than
-                  any portfolio description.
+                  Clients hire based on samples, not claims. Digitize 10 to 15 examples across different
+                  jobs: wordmark logos, sports crests, monograms, and a few multi-color pieces. Photograph
+                  the stitched result on fabric, not just the screen preview. Real sewn samples build
+                  trust faster than a written portfolio.
                 </p>
                 <p className="body-text">
-                  List your portfolio on freelance platforms and embroidery-specific marketplaces, and be
-                  transparent about turnaround time and supported file formats — clients filter for this
-                  first.
+                  List work on freelance sites and embroidery marketplaces. Be clear about turnaround
+                  time and file formats you support. Clients filter on that first.
                 </p>
               </Reveal>
             </section>
@@ -552,16 +548,15 @@ export default function BlogPostPage() {
                 <SectionEyebrow index="09" label="The Business Side" />
                 <h2 className="section-heading">How Digitizers Earn Money</h2>
                 <p className="body-text">
-                  Most digitizers charge per design rather than by the hour, with pricing scaling by
-                  complexity, stitch count, and number of colors. Simple single-color logos sit at the
-                  lower end of the range, while large multi-color or photo-stitch designs command
-                  significantly more. Many digitizers also offer rush pricing for same-day turnaround and
-                  retainer arrangements for embroidery shops with recurring volume.
+                  Most digitizers charge per design, not by the hour. Price depends on complexity, stitch
+                  count, and color count. Simple single-color logos sit at the lower end. Large multi-color
+                  or photo-style designs cost more. Many also charge rush fees for same-day work or set up
+                  retainers with shops that send steady volume.
                 </p>
                 <p className="body-text">
-                  As speed and accuracy improve, digitizers typically shift from per-job freelance work
-                  toward standing relationships with a handful of embroidery shops or apparel brands —
-                  trading marketplace competition for predictable recurring revenue.
+                  As speed and accuracy improve, many digitizers move from one-off freelance jobs to
+                  regular accounts with embroidery shops or apparel brands. That usually means less
+                  marketplace competition and more predictable monthly work.
                 </p>
               </Reveal>
             </section>
@@ -587,10 +582,10 @@ export default function BlogPostPage() {
               <div className="closing-cta">
                 <div className="closing-cta-edge" />
                 <div className="relative z-10">
-                  <h3 className="closing-cta-title">Have a design ready but no time to digitize it?</h3>
+                  <h3 className="closing-cta-title">Have artwork but no time to digitize it?</h3>
                   <p className="closing-cta-body">
-                    Our team digitizes logos, patches, and full apparel collections with fast turnaround
-                    and clean, production-ready stitch files.
+                    We handle embroidery digitizing, vector art, and patches from our Fremont studio.
+                    Most jobs turn around in 24 hours, and we send files ready to run on your machine.
                   </p>
                   <Link href="/contact-us" className="closing-cta-button group">
                     <span className="relative z-10 flex items-center justify-center gap-2">

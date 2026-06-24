@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | DigiVector Hub",
   },
   description:
-    "Professional embroidery digitizing, vector art conversion, and custom patches. USA-based studio with 24-hour turnaround, all machine formats, and free revisions. Embroidery from $1 per 1,000 stitches · vector art from $10.",
+    "Professional embroidery digitizing, vector art conversion, and custom patches. USA-based studio with 24-hour turnaround, all machine formats, and free revisions. Embroidery from $1 per 1,000 stitches. Vector art from $10.",
   keywords: [
     "embroidery digitizing",
     "vector art conversion",

@@ -165,7 +165,7 @@ function validate(form: FormState): FormErrors {
 
   if (!form.subject) errors.subject = "Choose a topic.";
 
-  if (!form.message.trim()) errors.message = "Tell us about your project.";
+  if (!form.message.trim()) errors.message = "Tell us about the job.";
   else if (form.message.trim().length < 12) errors.message = "Add a few more details.";
   else if (form.message.length > MESSAGE_LIMIT) errors.message = "Message is too long.";
 
@@ -330,12 +330,12 @@ export default function ContactUsPage() {
             </span>
 
             <h1 className="hero-heading mt-6">
-              <span className="hero-line-thin block">LET&apos;S TALK ABOUT</span>
-              <span className="hero-accent block">YOUR PROJECT</span>
+              <span className="hero-line-thin block">GET IN TOUCH</span>
+              <span className="hero-accent block">ABOUT YOUR ORDER</span>
             </h1>
 
-            <p className="mx-auto mt-6 max-w-lg text-[15px] font-light leading-relaxed text-[#7A6962]">
-              Questions about digitizing, vector art, or patches? Reach out — we typically reply within a few hours.
+            <p className="mx-auto mt-6 max-w-lg text-[15px] font-normal leading-relaxed text-[#7A6962]">
+              Need a quote on embroidery digitizing, vector art, or custom patches? Call, email, or use the form below. We usually reply within a few hours on business days.
             </p>
           </div>
 
@@ -349,7 +349,7 @@ export default function ContactUsPage() {
           >
             <div className="stat-block">
               <p className="stat-number-big">{filesStat.toLocaleString()}+</p>
-              <p className="stat-label-thin">Designs Delivered</p>
+              <p className="stat-label-thin">Files Completed</p>
             </div>
             <div className="stat-block">
               <p className="stat-number-big">{onTimeStat}%</p>
@@ -357,7 +357,7 @@ export default function ContactUsPage() {
             </div>
             <div className="stat-block">
               <p className="stat-number-big">{clientStat}+</p>
-              <p className="stat-label-thin">Happy Clients</p>
+              <p className="stat-label-thin">Businesses Served</p>
             </div>
           </div>
 
@@ -491,8 +491,8 @@ export default function ContactUsPage() {
                     <h2 className="mt-7 font-display text-[26px] font-black tracking-tight text-[#1A1410]">
                       MESSAGE SENT
                     </h2>
-                    <p className="mt-3 max-w-xs text-[14px] font-light leading-relaxed text-[#7A6962]">
-                      Thanks for reaching out. Our team will get back to you shortly with next steps.
+                    <p className="mt-3 max-w-xs text-[14px] font-normal leading-relaxed text-[#7A6962]">
+                      Thanks for reaching out. We will review your message and get back to you with pricing and next steps.
                     </p>
                     <button
                       onClick={() => {
@@ -579,7 +579,7 @@ export default function ContactUsPage() {
                             onFocus={() => setFocusedField("phone")}
                             onBlur={handleBlur("phone")}
                             className={`field-input ${fieldStateClass("phone")}`}
-                            placeholder="(510) 836-6100"
+                            placeholder={CONTACT.phone}
                           />
                           {touched.phone && errors.phone && <p className="field-error-text">{errors.phone}</p>}
                         </div>
@@ -764,7 +764,7 @@ export default function ContactUsPage() {
                           onBlur={handleBlur("message")}
                           maxLength={MESSAGE_LIMIT + 40}
                           className={`field-input resize-y ${fieldStateClass("message")}`}
-                          placeholder="Tell us about your project — logo style, stitch count, garment type, deadline..."
+                          placeholder="Tell us about the job: logo type, garment, colors, deadline, and anything else we should know."
                         />
                         {touched.message && errors.message && <p className="field-error-text">{errors.message}</p>}
                       </div>

@@ -26,9 +26,9 @@ const GALLERY_IMAGES = [
   { id: 16, src: "/emb16.png", alt: "Embroidery digitizing sample 16" },
   { id: 17, src: "/emb17.png", alt: "Embroidery digitizing sample 17" },
   { id: 24, src: "/emb24.png", alt: "Embroidery digitizing sample 24" },
-  { id: 104, src: "/image4.png", alt: "Lion logo — embroidery digitizing" },
-  { id: 105, src: "/image5.png", alt: "Spider-Man design — embroidery digitizing" },
-  { id: 106, src: "/image6.png", alt: "Money stack design — embroidery digitizing" },
+  { id: 104, src: "/image4.png", alt: "Lion logo embroidery digitizing" },
+  { id: 105, src: "/image5.png", alt: "Spider-Man design embroidery digitizing" },
+  { id: 106, src: "/image6.png", alt: "Money stack design embroidery digitizing" },
 ] as const;
 
 const FORMATS = ["DST", "PES", "EXP", "JEF", "VP3", "XXX", "HUS"];
@@ -52,7 +52,7 @@ const PROCESS_STEPS = [
   {
     num: "04",
     title: "File Delivery",
-    body: "Receive your production-ready file in your required format — DST, PES, EXP, and more — typically within 24 hours.",
+    body: "You receive your file in the format you need (DST, PES, EXP, and more), usually within 24 hours.",
   },
 ];
 
@@ -63,11 +63,11 @@ const SERVICES = [
   },
   {
     title: "Patch Digitizing",
-    body: "Dense, durable stitch files optimized for embroidered patches — including merrowed and laser-cut borders.",
+    body: "Stitch files built for embroidered patches, including merrowed and laser-cut borders.",
   },
   {
     title: "Photo-Stitch & Portraits",
-    body: "Advanced shading and gradient techniques for photo-realistic embroidered portraits and detailed artwork.",
+    body: "Shading and gradient work for photo-style embroidered portraits and detailed artwork.",
   },
   {
     title: "Bulk & Wholesale Orders",
@@ -286,17 +286,17 @@ export default function EmbroideryDigitizingPage() {
           >
             <span className="eyebrow-badge">
               <span className="eyebrow-dot" />
-              Our Craft
+              Our Services
             </span>
 
             <h1 className="hero-heading mt-6">
-              <span className="heading-thin block">PRECISION</span>
-              <span className="heading-bold block">EMBROIDERY DIGITIZING</span>
+              <span className="heading-thin block">EMBROIDERY</span>
+              <span className="heading-bold block">DIGITIZING</span>
             </h1>
 
-            <p className="mx-auto mt-6 max-w-xl text-[15px] font-light leading-relaxed text-[#7A6962]">
-              Every logo, patch, and design hand-digitized stitch-by-stitch for clean registration,
-              fabric-accurate density, and production-ready output — delivered fast.
+            <p className="mx-auto mt-6 max-w-xl text-[15px] font-normal leading-relaxed text-[#7A6962]">
+              Logos, patches, and apparel designs digitized stitch by stitch. We set density, underlay,
+              and pull compensation so files run cleanly on your machine. Most orders ship within 24 hours.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
@@ -488,7 +488,7 @@ export default function EmbroideryDigitizingPage() {
               <div className="relative z-10 text-center">
                 <h3 className="closing-cta-title">Ready to digitize your design?</h3>
                 <p className="closing-cta-body">
-                  Send your artwork and get a free quote with turnaround time — usually within the hour.
+                  Send your artwork and get a free quote with turnaround time, usually within the hour.
                 </p>
                 <Link href="/contact-us" className="closing-cta-button group">
                   <span className="relative z-10 flex items-center justify-center gap-2">

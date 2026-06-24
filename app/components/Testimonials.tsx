@@ -85,8 +85,8 @@ export default function Testimonials() {
             <h2 id="trust-heading" className="tm-display" style={{ fontSize: "clamp(32px,4.5vw,48px)", fontWeight: 800, color: "#111", margin: "12px 0 16px", lineHeight: 1.1 }}>
               Trusted by <span style={{ color: "#C41E3A" }}>{SITE_STATS.clientsLabel}</span> Clients
             </h2>
-            <p style={{ fontSize: 16, lineHeight: 1.75, color: "var(--text-body)", fontWeight: 300 }}>
-              USA-based embroidery digitizing, vector art, and custom patches — {SITE_STATS.satisfactionLabel} satisfaction, {SITE_STATS.turnaroundLabel} standard turnaround.
+            <p style={{ fontSize: 16, lineHeight: 1.75, color: "var(--text-body)", fontWeight: 400 }}>
+              We do embroidery digitizing, vector conversion, and custom patches for print shops, teams, and apparel companies across the US. {SITE_STATS.satisfactionLabel} client satisfaction and {SITE_STATS.turnaroundLabel} turnaround on standard orders.
             </p>
           </div>
 

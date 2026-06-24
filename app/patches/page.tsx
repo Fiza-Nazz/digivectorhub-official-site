@@ -17,28 +17,28 @@ const PATCH_IMAGES = [
   { id: 4, src: "/pat4.png", alt: "Custom embroidered patch design 4" },
   { id: 5, src: "/pat5.png", alt: "Custom embroidered patch design 5" },
   { id: 6, src: "/pat6.png", alt: "Custom embroidered patch design 6" },
-  { id: 107, src: "/image7.png", alt: "POW comic patch — custom embroidery" },
+  { id: 107, src: "/image7.png", alt: "POW comic patch custom embroidery" },
 ] as const;
 
 const PATCH_TYPES = [
   {
     name: "Embroidered",
-    desc: "Classic raised-thread texture, the most popular choice for team and brand patches.",
+    desc: "Raised-thread patches. Common choice for team uniforms and brand emblems.",
     border: "Merrowed Edge",
   },
   {
     name: "Woven",
-    desc: "Flat, finely detailed finish ideal for intricate logos and small text.",
+    desc: "Flat weave with sharp detail. Good for small text and intricate logos.",
     border: "Heat-Cut Edge",
   },
   {
     name: "PVC / Rubber",
-    desc: "Durable, weatherproof patches with bold 3D relief — built for outdoor gear.",
+    desc: "Durable, weatherproof patches with bold 3D relief, built for outdoor gear.",
     border: "Molded Edge",
   },
   {
     name: "Leather",
-    desc: "Premium debossed or laser-engraved leather for caps and heritage branding.",
+    desc: "Debossed or laser-engraved leather patches for caps and heritage branding.",
     border: "Stitched Edge",
   },
 ];
@@ -219,13 +219,13 @@ export default function PatchesPage() {
             </span>
 
             <h1 className="hero-heading mt-7">
-              <span className="heading-thin block">CRAFTED EMBLEMS,</span>
-              <span className="heading-bold block">STITCHED TO LAST</span>
+              <span className="heading-thin block">CUSTOM PATCHES,</span>
+              <span className="heading-bold block">BUILT TO LAST</span>
             </h1>
 
-            <p className="mx-auto mt-6 max-w-lg text-[15px] font-light leading-relaxed text-[#7A6962]">
-              From embroidered classics to rugged PVC — every patch is built with precision stitching,
-              accurate color matching, and edge finishing that holds up for years.
+            <p className="mx-auto mt-6 max-w-lg text-[15px] font-normal leading-relaxed text-[#7A6962]">
+              From embroidered classics to rugged PVC. Every patch gets accurate color matching and edge
+              finishing that holds up through regular wear.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center justify-center gap-4">

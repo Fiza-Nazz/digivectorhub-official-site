@@ -29,8 +29,8 @@ const SERVICES: ServiceItem[] = [
     id: "embroidery",
     index: "01",
     name: "Embroidery Digitizing",
-    tagline: "Stitch-perfect, machine-ready",
-    description: "Hand-punched digitizing tuned for clean stitch flow, minimal thread breaks, and true-to-art density on any fabric.",
+    tagline: "Files that run on your machine",
+    description: "We digitize logos and artwork by hand. Stitch paths, underlay, and density are set for the fabric you plan to run.",
     price: PRICING_RANGES.embroidery,
     unit: "by stitch count & size",
     priceTiers: EMBROIDERY_PRICING.map((tier) => ({
@@ -40,7 +40,7 @@ const SERVICES: ServiceItem[] = [
     })),
     turnaround: SITE_STATS.turnaroundLabel,
     formats: ["DST", "PES", "EXP", "JEF", "VP3", "XXX", "HUS"],
-    highlights: ["Underlay tuned per fabric", "Push/pull compensation", "Free format conversion"],
+    highlights: ["Underlay set per fabric type", "Push and pull compensation", "Free format conversion"],
     icon: "needle",
     featured: true,
     href: "/embroidery-digitizing",
@@ -49,8 +49,8 @@ const SERVICES: ServiceItem[] = [
     id: "vector",
     index: "02",
     name: "Vector Art Conversion",
-    tagline: "Infinitely scalable artwork",
-    description: "Raster logos rebuilt as crisp, layered vector paths — ready for screen print, signage, or any scale from favicon to billboard.",
+    tagline: "Clean vectors from messy artwork",
+    description: "Send a JPG, PNG, or PDF and we rebuild the logo as layered vector art for print shops, signs, and production runs.",
     price: PRICING_RANGES.vector,
     unit: "by complexity",
     priceTiers: VECTOR_PRICING.map((tier) => ({
@@ -60,7 +60,7 @@ const SERVICES: ServiceItem[] = [
     })),
     turnaround: SITE_STATS.turnaroundLabel,
     formats: ["AI", "EPS", "SVG", "PDF"],
-    highlights: ["Pantone color matching", "Layered & editable paths", "Print + web variants"],
+    highlights: ["Pantone color matching when needed", "Layered, editable paths", "Print and web file variants"],
     icon: "vector",
     href: "/vector-art",
   },
@@ -68,23 +68,23 @@ const SERVICES: ServiceItem[] = [
     id: "patches",
     index: "03",
     name: "Custom Patches",
-    tagline: "From file to finished patch",
-    description: "Full-service patch production — digitizing, border styling, and backing options for merrowed, embroidered, or PVC patches.",
+    tagline: "Patch files and proofs",
+    description: "We digitize the patch design, set the border, and send stitch files plus a PNG mockup so you can approve it before production.",
     price: PRICING_FROM.patches,
     unit: "bulk & design quote",
     turnaround: SITE_STATS.turnaroundLabel,
     formats: ["DST", "PES", "Mockup PNG"],
-    highlights: ["Iron-on · sew-on · Velcro", "3D puff simulation", "Bulk-order ready files"],
+    highlights: ["Iron-on, sew-on, and Velcro backing", "3D puff where needed", "Bulk orders welcome"],
     icon: "patch",
     href: "/patches",
   },
 ];
 
 const PROCESS = [
-  { step: "Upload", detail: "Drop your artwork — any format, any size." },
-  { step: "Quote", detail: "Pricing and turnaround confirmed within hours." },
-  { step: "Craft", detail: "Our digitizers punch, trace, or build by hand." },
-  { step: "Deliver", detail: "Machine-ready files land in your inbox." },
+  { step: "Upload", detail: "Send your artwork in whatever format you have." },
+  { step: "Quote", detail: "We confirm price and turnaround, usually within a few hours." },
+  { step: "Digitize", detail: "A digitizer works the file by hand." },
+  { step: "Deliver", detail: "Finished files hit your inbox ready to run." },
 ];
 
 function ServiceIcon({ name }: { name: string }) {
@@ -153,7 +153,7 @@ function ServiceCard({ service, delay, inView }: { service: ServiceItem; delay: 
       {service.featured && (
         <div className="sv2-badge">
           <span className="sv2-badge-dot" />
-          Most Requested
+          Most Ordered
         </div>
       )}
 
@@ -403,17 +403,17 @@ export default function ServicesSection() {
               <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#C41E3A", display: "inline-block", position: "relative" }}>
                 <span style={{ position: "absolute", inset: "-4px", borderRadius: "50%", border: "1px solid #C41E3A", animation: "sv2-pulse-ring 2s infinite" }} />
               </span>
-              <span className="qs2-mono" style={{ fontSize: "10px", fontWeight: 500, letterSpacing: "0.2em", color: "#C41E3A", textTransform: "uppercase" }}>What We Craft</span>
+              <span className="qs2-mono" style={{ fontSize: "10px", fontWeight: 500, letterSpacing: "0.2em", color: "#C41E3A", textTransform: "uppercase" }}>What We Do</span>
             </div>
 
             <h2 id="services-h" className="qs2-display" style={{ fontSize: "clamp(40px,5.5vw,64px)", fontWeight: 900, lineHeight: 1.05, letterSpacing: "-0.03em", color: "#111111", marginBottom: "20px" }}>
-              Services Built For <span style={{ color: "#C41E3A" }}>Makers</span>
+              Our <span style={{ color: "#C41E3A" }}>Services</span>
             </h2>
 
             <div style={{ width: "60px", height: "2px", background: "linear-gradient(90deg,#C41E3A,#D4AF37)", margin: "0 auto 28px", animation: "sv2-line-draw 1.2s 0.3s both" }} />
 
-            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.70)", fontWeight: 300, maxWidth: "560px", margin: "0 auto" }}>
-              Three disciplines, one studio standard: precise, fast, and built to run clean on the machines you actually use.
+            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.70)", fontWeight: 400, maxWidth: "560px", margin: "0 auto" }}>
+              Three services from one small shop in Fremont. Every file is checked before it goes out.
             </p>
           </div>
 
@@ -427,9 +427,9 @@ export default function ServicesSection() {
           {/* Process */}
           <div ref={processRef} className={`sv2-reveal ${processIn ? "in" : ""}`}>
             <div style={{ textAlign: "center", marginBottom: "56px" }}>
-              <span className="qs2-mono" style={{ fontSize: "10px", color: "rgba(184,134,11,0.8)", letterSpacing: "0.2em", textTransform: "uppercase" }}>The Process</span>
+              <span className="qs2-mono" style={{ fontSize: "10px", color: "rgba(184,134,11,0.8)", letterSpacing: "0.2em", textTransform: "uppercase" }}>How It Works</span>
               <h3 className="qs2-display" style={{ fontSize: "clamp(26px,3vw,34px)", fontWeight: 800, color: "#111", marginTop: "10px" }}>
-                From file to <span style={{ color: "#C41E3A" }}>finished</span>
+                From upload to <span style={{ color: "#C41E3A" }}>finished file</span>
               </h3>
             </div>
 

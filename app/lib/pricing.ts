@@ -1,8 +1,8 @@
 export const EMBROIDERY_PRICING = [
   { label: "Starter", price: "$1", unit: "per 1,000 stitches", stitches: "Up to 1,000 stitches" },
   { label: "Left Chest / Hat Logo", price: "$10", unit: "flat rate", stitches: "5,000 – 8,000 stitches" },
-  { label: "Jacket / Bag — Simple", price: "$15", unit: "flat rate", stitches: "8\" × 8\" design area" },
-  { label: "Jacket / Bag — Complex", price: "$15+", unit: "custom quote", stitches: "8\" × 8\" and above" },
+  { label: "Jacket / Bag (Simple)", price: "$15", unit: "flat rate", stitches: "8\" × 8\" design area" },
+  { label: "Jacket / Bag (Complex)", price: "$15+", unit: "custom quote", stitches: "8\" × 8\" and above" },
 ] as const;
 
 export const VECTOR_PRICING = [

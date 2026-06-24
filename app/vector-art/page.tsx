@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { SITE_STATS } from "@/lib/site-data";
+import { BUSINESS, SITE_STATS } from "@/lib/site-data";
 import { submitContactForm } from "@/lib/submit-contact";
 import { VECTOR_FAQS } from "@/lib/faqs";
 import FaqSection from "@/components/FaqSection";
@@ -17,9 +17,9 @@ const ART_IMAGES = [
   { id: 5, src: "/art5.png", alt: "Vector art conversion sample 5" },
   { id: 6, src: "/art6.png", alt: "Vector art conversion sample 6" },
   { id: 7, src: "/art7.png", alt: "Vector art conversion sample 7" },
-  { id: 101, src: "/image1.png", alt: "J&J Pipe Works logo — vector art" },
-  { id: 102, src: "/image2.png", alt: "Roof Care of Windsor — vector art" },
-  { id: 103, src: "/image3.png", alt: "250 Years of the USA — vector artwork" },
+  { id: 101, src: "/image1.png", alt: "J&J Pipe Works logo vector art" },
+  { id: 102, src: "/image2.png", alt: "Roof Care of Windsor vector art" },
+  { id: 103, src: "/image3.png", alt: "250 Years of the USA vector artwork" },
 ] as const;
 
 const SUBJECT_OPTIONS = [
@@ -379,13 +379,13 @@ export default function VectorArtPage() {
             </span>
 
             <h1 className="hero-heading mt-6">
-              <span className="heading-bold block">PIXELS INTO</span>
-              <span className="heading-thin block">PERFECT PATHS</span>
+              <span className="heading-thin block">HAND-TRACED</span>
+              <span className="heading-bold block">VECTOR ART</span>
             </h1>
 
-            <p className="mt-6 max-w-md text-[15px] font-light leading-relaxed text-[#7A6962]">
-              Hand-traced, infinitely scalable vector artwork from any logo, sketch, or low-resolution
-              image — built for print, signage, and production at any size.
+            <p className="mt-6 max-w-md text-[15px] font-normal leading-relaxed text-[#7A6962]">
+              Hand-traced, scalable vector artwork from any logo, sketch, or low-resolution image.
+              Built for print, signage, and production at any size.
             </p>
 
             <div
@@ -512,7 +512,7 @@ export default function VectorArtPage() {
             </div>
             <h2 className="section-heading mt-4">Request Your Free Quote</h2>
             <p className="mt-4 text-[14.5px] font-light leading-relaxed text-[#7A6962]">
-              Send your artwork details below and we&apos;ll reply with pricing and turnaround — usually
+              Send your artwork details below and we will reply with pricing and turnaround, usually
               within the hour.
             </p>
           </div>
@@ -605,7 +605,7 @@ export default function VectorArtPage() {
                           onFocus={() => setFocusedField("phone")}
                           onBlur={handleBlur("phone")}
                           className={`field-input ${fieldStateClass("phone")}`}
-                          placeholder="(510) 836-6100"
+                          placeholder={BUSINESS.phone}
                         />
                         {touched.phone && errors.phone && <p className="field-error-text">{errors.phone}</p>}
                       </div>
@@ -790,7 +790,7 @@ export default function VectorArtPage() {
                         onBlur={handleBlur("message")}
                         maxLength={MESSAGE_LIMIT + 40}
                         className={`field-input resize-y ${fieldStateClass("message")}`}
-                        placeholder="Tell us about your artwork — source quality, intended use, color count, deadline..."
+                        placeholder="Tell us about your artwork: source quality, intended use, color count, deadline..."
                       />
                       {touched.message && errors.message && <p className="field-error-text">{errors.message}</p>}
                     </div>
