@@ -407,7 +407,7 @@ export default function ServicesSection() {
             </div>
 
             <h2 id="services-h" className="qs2-display" style={{ fontSize: "clamp(40px,5.5vw,64px)", fontWeight: 900, lineHeight: 1.05, letterSpacing: "-0.03em", color: "#111111", marginBottom: "20px" }}>
-              Services Built For <span style={{ color: "#C41E3A", fontStyle: "italic" }}>Makers</span>
+              Services Built For <span style={{ color: "#C41E3A" }}>Makers</span>
             </h2>
 
             <div style={{ width: "60px", height: "2px", background: "linear-gradient(90deg,#C41E3A,#D4AF37)", margin: "0 auto 28px", animation: "sv2-line-draw 1.2s 0.3s both" }} />
@@ -429,7 +429,7 @@ export default function ServicesSection() {
             <div style={{ textAlign: "center", marginBottom: "56px" }}>
               <span className="qs2-mono" style={{ fontSize: "10px", color: "rgba(184,134,11,0.8)", letterSpacing: "0.2em", textTransform: "uppercase" }}>The Process</span>
               <h3 className="qs2-display" style={{ fontSize: "clamp(26px,3vw,34px)", fontWeight: 800, color: "#111", marginTop: "10px" }}>
-                From file to <span style={{ color: "#C41E3A", fontStyle: "italic" }}>finished</span>
+                From file to <span style={{ color: "#C41E3A" }}>finished</span>
               </h3>
             </div>
 

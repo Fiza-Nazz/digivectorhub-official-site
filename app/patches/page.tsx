@@ -493,7 +493,6 @@ export default function PatchesPage() {
         }
         .heading-thin {
           font-family: var(--font-heading);
-          font-style: italic;
           font-weight: 500;
           letter-spacing: 0.01em;
           font-size: clamp(1.6rem, 3.4vw, 2.3rem);
@@ -790,7 +789,6 @@ export default function PatchesPage() {
         }
         .swatch-roman {
           font-family: var(--font-heading);
-          font-style: italic;
           font-size: 22px;
           color: #c9a24b;
           margin-bottom: 10px;
@@ -882,7 +880,6 @@ export default function PatchesPage() {
         .roman-numeral {
           display: block;
           font-family: var(--font-heading);
-          font-style: italic;
           font-size: 32px;
           color: #c9a24b;
           margin-bottom: 12px;

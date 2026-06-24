@@ -369,8 +369,8 @@ export default function QuoteSection() {
               Start Your
             </h2>
             <h2 className="qs2-display" style={{ fontSize: "clamp(42px,6vw,74px)", fontWeight: 900, lineHeight: 1.0, letterSpacing: "-0.03em", marginBottom: "28px" }}>
-              <span style={{ color: "transparent", WebkitTextStroke: "1.5px rgba(196,30,58,0.6)", fontStyle: "italic" }}>Design</span>
-              <span style={{ color: "#C41E3A", fontStyle: "italic" }}> Journey</span>
+              <span style={{ color: "transparent", WebkitTextStroke: "1.5px rgba(196,30,58,0.6)" }}>Design</span>
+              <span style={{ color: "#C41E3A" }}> Journey</span>
             </h2>
 
             <div style={{ width: "60px", height: "2px", background: "linear-gradient(90deg,#C41E3A,#D4AF37)", margin: "0 auto 28px", animation: "qs2-line-draw 1.2s 0.3s both" }} />
@@ -387,7 +387,7 @@ export default function QuoteSection() {
             <div ref={leftRef}>
               <div className={`qs2-reveal-r ${leftIn ? "in" : ""}`} style={{ marginBottom: "40px" }}>
                 <h3 className="qs2-display" style={{ fontSize: "clamp(26px,3vw,34px)", fontWeight: 800, color: "#111", marginBottom: "6px", lineHeight: 1.1 }}>
-                  Why DigiVector<br /><span style={{ color: "#C41E3A", fontStyle: "italic" }}>Hub</span>
+                  Why DigiVector<br /><span style={{ color: "#C41E3A" }}>Hub</span>
                 </h3>
                 <div style={{ display: "flex", alignItems: "center", gap: "12px", marginTop: "16px" }}>
                   <div style={{ height: "1px", width: "48px", background: "linear-gradient(90deg,#D4AF37,transparent)" }} />
@@ -449,7 +449,7 @@ export default function QuoteSection() {
                     <div style={{ position: "relative" }}>
                       <span className="qs2-mono" style={{ fontSize: "10px", color: "#C41E3A", letterSpacing: "0.2em", fontWeight: 500, textTransform: "uppercase" }}>[ FREE QUOTE ]</span>
                       <h3 className="qs2-display" style={{ fontSize: "32px", fontWeight: 800, color: "#111", margin: "8px 0 6px", lineHeight: 1.1 }}>
-                        Get A <span style={{ color: "#C41E3A", fontStyle: "italic" }}>Quote</span>
+                        Get A <span style={{ color: "#C41E3A" }}>Quote</span>
                       </h3>
                       <p style={{ fontSize: "13.5px", color: "rgba(17,17,17,0.65)", lineHeight: 1.6, fontWeight: 300 }}>
                         Detailed quote delivered within 24 hours.

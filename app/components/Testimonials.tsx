@@ -83,7 +83,7 @@ export default function Testimonials() {
           <div className={`tm-reveal ${inView ? "in" : ""}`} style={{ textAlign: "center", maxWidth: 680, margin: "0 auto 56px" }}>
             <span style={{ fontSize: 10, letterSpacing: "0.2em", textTransform: "uppercase", color: "#C41E3A", fontWeight: 600 }}>Why Choose Us</span>
             <h2 id="trust-heading" className="tm-display" style={{ fontSize: "clamp(32px,4.5vw,48px)", fontWeight: 800, color: "#111", margin: "12px 0 16px", lineHeight: 1.1 }}>
-              Trusted by <span style={{ color: "#C41E3A", fontStyle: "italic" }}>{SITE_STATS.clientsLabel}</span> Clients
+              Trusted by <span style={{ color: "#C41E3A" }}>{SITE_STATS.clientsLabel}</span> Clients
             </h2>
             <p style={{ fontSize: 16, lineHeight: 1.75, color: "var(--text-body)", fontWeight: 300 }}>
               USA-based embroidery digitizing, vector art, and custom patches — {SITE_STATS.satisfactionLabel} satisfaction, {SITE_STATS.turnaroundLabel} standard turnaround.

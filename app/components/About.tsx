@@ -257,7 +257,7 @@ export default function AboutPage() {
             {/* Headline */}
             <div style={{ marginBottom:"32px" }}>
               <div style={{ animation:"ab-up .8s .15s both ease-out", fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(36px,4.2vw,58px)", lineHeight:1.0, letterSpacing:"-.03em", color:"#111" }}>Craft</div>
-              <div style={{ animation:"ab-up .8s .28s both ease-out", fontFamily:"var(--font-heading)", fontWeight:400, fontStyle:"italic", fontSize:"clamp(32px,3.8vw,52px)", lineHeight:1.05, letterSpacing:"-.02em", color:"#C41E3A" }}>Meets</div>
+              <div style={{ animation:"ab-up .8s .28s both ease-out", fontFamily:"var(--font-heading)", fontWeight:400, fontSize:"clamp(32px,3.8vw,52px)", lineHeight:1.05, letterSpacing:"-.02em", color:"#C41E3A" }}>Meets</div>
               <div style={{ animation:"ab-up .8s .40s both ease-out", fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(36px,4.2vw,58px)", lineHeight:1.0, letterSpacing:"-.03em", color:"#111" }}>
                 Digital <span style={{ color:"#D4AF37" }}>Precision.</span>
               </div>
@@ -412,7 +412,7 @@ export default function AboutPage() {
               <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(36px,4.2vw,58px)", lineHeight:1.0, color:"#111", letterSpacing:"-.03em", marginBottom:"6px" }}>
                 We Make Your Art
               </h2>
-              <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:400, fontStyle:"italic", fontSize:"clamp(32px,3.8vw,52px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"24px" }}>
+              <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:400, fontSize:"clamp(32px,3.8vw,52px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"24px" }}>
                 Machine-Ready.
               </h2>
 
@@ -591,7 +591,7 @@ export default function AboutPage() {
             <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(42px,6vw,78px)", lineHeight:.95, color:"#111", letterSpacing:"-.03em", marginBottom:"8px" }}>
               Let's Turn Your Art
             </h2>
-            <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:400, fontStyle:"italic", fontSize:"clamp(36px,5vw,68px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"28px" }}>
+            <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:400, fontSize:"clamp(36px,5vw,68px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"28px" }}>
               Into Something Real.
             </h2>
 

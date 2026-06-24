@@ -295,7 +295,7 @@ export default function Footer() {
                 </span>
               </div>
               <h2 style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(26px,3.6vw,42px)", fontWeight: 900, lineHeight: 1.1, color: "#fff", letterSpacing: "-.025em", margin: 0 }}>
-                Bring Your Designs <span style={{ color: "#D4AF37", fontStyle: "italic" }}>To Life</span>
+                Bring Your Designs <span style={{ color: "#D4AF37" }}>To Life</span>
               </h2>
               <p style={{ marginTop: "12px", maxWidth: "440px", fontSize: "14px", lineHeight: 1.7, color: "rgba(255,255,255,.5)", fontWeight: 300 }}>
                 Machine-ready embroidery files, vector art, and custom patches — {SITE_STATS.turnaroundLabel} standard turnaround.
@@ -389,7 +389,7 @@ export default function Footer() {
                   Get a Quote
                 </span>
                 <div style={{ fontFamily: "var(--font-heading)", fontSize: "18px", fontWeight: 800, color: "#fff", margin: "8px 0 6px", lineHeight: 1.2 }}>
-                  Ready to <span style={{ color: "#D4AF37", fontStyle: "italic" }}>Start?</span>
+                  Ready to <span style={{ color: "#D4AF37" }}>Start?</span>
                 </div>
                 <p style={{ fontSize: "12px", color: "rgba(255,255,255,.45)", lineHeight: 1.6, marginBottom: "0", fontWeight: 300 }}>
                   Upload your artwork on our contact page. We reply within a few hours with pricing and turnaround.
