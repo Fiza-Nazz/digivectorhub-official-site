@@ -146,9 +146,8 @@ export default function Footer() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=JetBrains+Mono:wght@400;500&display=swap');
         *,*::before,*::after{box-sizing:border-box;}
-        .ft7{font-family:'Space Grotesk',sans-serif;}
+        .ft7{font-family:var(--font-body);}
 
         @keyframes ft7-up{from{opacity:0;transform:translateY(36px);}to{opacity:1;transform:translateY(0);}}
         @keyframes ft7-bar{0%,100%{background-position:0% 50%;}50%{background-position:100% 50%;}}
@@ -168,7 +167,7 @@ export default function Footer() {
         .ft7-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;
           padding:15px 30px;border:none;cursor:pointer;text-decoration:none;
           background:linear-gradient(135deg,#C41E3A,#a01830,#C41E3A);background-size:200%;
-          color:#fff;font-family:'Space Grotesk',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+          color:#fff;font-family:var(--font-body);font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
           transition:all .35s cubic-bezier(.16,1,.3,1);}
         .ft7-btn:hover{background-position:100% 0;transform:translateY(-3px);box-shadow:0 20px 44px rgba(196,30,58,.5);}
         .ft7-btn-shim{position:absolute;top:0;left:0;width:30%;height:100%;background:rgba(255,255,255,.2);transform:translateX(-200%) skewX(-20deg);pointer-events:none;}
@@ -180,9 +179,9 @@ export default function Footer() {
         .ft7-sc:hover{background:rgba(255,255,255,.04);}
         .ft7-sc::after{content:'';position:absolute;bottom:0;left:50%;width:0;height:2px;background:linear-gradient(90deg,#C41E3A,#D4AF37);transition:width .4s cubic-bezier(.16,1,.3,1);transform:translateX(-50%);}
         .ft7-sc:hover::after{width:44%;}
-        .ft7-sv{font-family:'Playfair Display',serif;font-size:clamp(24px,2.8vw,34px);font-weight:800;color:#fff;line-height:1;}
+        .ft7-sv{font-family:var(--font-heading);font-size:clamp(24px,2.8vw,34px);font-weight:800;color:#fff;line-height:1;}
         .ft7-sv span{color:#D4AF37;}
-        .ft7-sl{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:7px;font-family:'JetBrains Mono',monospace;}
+        .ft7-sl{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:7px;font-family:var(--font-body);}
 
         .ft7-body{background:#fff;padding:56px 40px 0;}
 
@@ -213,7 +212,7 @@ export default function Footer() {
         .ft7-mwrap{overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent,black 5%,black 95%,transparent);mask-image:linear-gradient(to right,transparent,black 5%,black 95%,transparent);background:#111;padding:14px 0;}
         .ft7-mtrack{display:flex;gap:44px;width:max-content;animation:ft7-mq 30s linear infinite;}
         .ft7-mtrack:hover{animation-play-state:paused;}
-        .ft7-mi{flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.14em;color:rgba(255,255,255,.35);display:flex;align-items:center;gap:12px;}
+        .ft7-mi{flex-shrink:0;font-family:var(--font-body);font-size:10px;font-weight:500;letter-spacing:.14em;color:rgba(255,255,255,.35);display:flex;align-items:center;gap:12px;}
 
         .ft7-legal{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 40px;font-size:12px;color:rgba(17,17,17,.38);background:#fff;border-top:1px solid rgba(17,17,17,.08);}
         .ft7-ll{color:rgba(17,17,17,.42);text-decoration:none;transition:color .2s;}
@@ -291,11 +290,11 @@ export default function Footer() {
                 <span style={{ width: "6px", height: "6px", background: "#D4AF37", display: "inline-block", position: "relative", flexShrink: 0 }}>
                   <span style={{ position: "absolute", inset: "-4px", border: "1px solid #D4AF37", animation: "ft7-pulse 2s infinite" }} />
                 </span>
-                <span style={{ fontFamily: "'JetBrains Mono',monospace", fontSize: "9.5px", color: "rgba(212,175,55,.9)", letterSpacing: ".22em", textTransform: "uppercase" }}>
+                <span style={{ fontFamily: "var(--font-body)", fontSize: "9.5px", color: "rgba(212,175,55,.9)", letterSpacing: ".22em", textTransform: "uppercase" }}>
                   Premium Digitizing Studio · {BUSINESS.locationShort}
                 </span>
               </div>
-              <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(26px,3.6vw,42px)", fontWeight: 900, lineHeight: 1.1, color: "#fff", letterSpacing: "-.025em", margin: 0 }}>
+              <h2 style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(26px,3.6vw,42px)", fontWeight: 900, lineHeight: 1.1, color: "#fff", letterSpacing: "-.025em", margin: 0 }}>
                 Bring Your Designs <span style={{ color: "#D4AF37", fontStyle: "italic" }}>To Life</span>
               </h2>
               <p style={{ marginTop: "12px", maxWidth: "440px", fontSize: "14px", lineHeight: 1.7, color: "rgba(255,255,255,.5)", fontWeight: 300 }}>
@@ -386,10 +385,10 @@ export default function Footer() {
 
             <div className="ft7-in" style={{ animationDelay: midIn ? ".22s" : "", opacity: midIn ? undefined : 0 }}>
               <div className="ft7-quote">
-                <span style={{ fontFamily: "'JetBrains Mono',monospace", fontSize: "9px", color: "#D4AF37", letterSpacing: ".2em", textTransform: "uppercase" }}>
+                <span style={{ fontFamily: "var(--font-body)", fontSize: "9px", color: "#D4AF37", letterSpacing: ".2em", textTransform: "uppercase" }}>
                   Get a Quote
                 </span>
-                <div style={{ fontFamily: "'Playfair Display',serif", fontSize: "18px", fontWeight: 800, color: "#fff", margin: "8px 0 6px", lineHeight: 1.2 }}>
+                <div style={{ fontFamily: "var(--font-heading)", fontSize: "18px", fontWeight: 800, color: "#fff", margin: "8px 0 6px", lineHeight: 1.2 }}>
                   Ready to <span style={{ color: "#D4AF37", fontStyle: "italic" }}>Start?</span>
                 </div>
                 <p style={{ fontSize: "12px", color: "rgba(255,255,255,.45)", lineHeight: 1.6, marginBottom: "0", fontWeight: 300 }}>

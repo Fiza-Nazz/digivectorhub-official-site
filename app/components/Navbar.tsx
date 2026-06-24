@@ -132,8 +132,6 @@ export default function Navbar() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800&display=swap');
-
         /* ── Entrance ── */
         @keyframes nb-slidein {
           from { transform: translateY(-100%); opacity: 0; }
@@ -161,7 +159,7 @@ export default function Navbar() {
           gap: 5px;
           padding: 0 15px;
           height: 100%;
-          font-family: 'Inter', sans-serif;
+          font-family: var(--font-body);
           font-weight: 700;
           font-size: 11px;
           letter-spacing: 0.12em;
@@ -266,7 +264,7 @@ export default function Navbar() {
         .nb-ditem-text { flex: 1; min-width: 0; }
         .nb-ditem-label {
           display: block;
-          font-family: 'Inter', sans-serif;
+          font-family: var(--font-body);
           font-weight: 600;
           font-size: 13.5px;
           color: rgba(255,255,255,0.9);
@@ -275,7 +273,7 @@ export default function Navbar() {
         }
         .nb-ditem-desc {
           display: block;
-          font-family: 'Inter', sans-serif;
+          font-family: var(--font-body);
           font-weight: 300;
           font-size: 11px;
           color: rgba(255,255,255,0.35);
@@ -283,7 +281,7 @@ export default function Navbar() {
         }
         .nb-ditem-tag {
           flex-shrink: 0;
-          font-family: 'Inter', sans-serif;
+          font-family: var(--font-body);
           font-size: 9px;
           font-weight: 800;
           letter-spacing: 0.1em;
@@ -303,7 +301,7 @@ export default function Navbar() {
           padding: 13px 22px;
           background: linear-gradient(90deg, #C41E3A, #a01830);
           color: #fff;
-          font-family: 'Inter', sans-serif;
+          font-family: var(--font-body);
           font-weight: 800;
           font-size: 10.5px;
           letter-spacing: 0.14em;
@@ -327,7 +325,7 @@ export default function Navbar() {
           padding: 11px 22px;
           background: linear-gradient(135deg, #C41E3A, #9b1530);
           color: #fff;
-          font-family: 'Inter', sans-serif;
+          font-family: var(--font-body);
           font-weight: 800;
           font-size: 11px;
           letter-spacing: 0.14em;
@@ -361,7 +359,7 @@ export default function Navbar() {
           padding: 9px 14px;
           border: 1.5px solid rgba(196,30,58,0.2);
           color: #1a1410;
-          font-family: 'Inter', sans-serif;
+          font-family: var(--font-body);
           font-weight: 600;
           font-size: 12px;
           letter-spacing: 0.02em;
@@ -466,7 +464,7 @@ export default function Navbar() {
         style={{
           position: "fixed", top: 8, left: 8, zIndex: 9999,
           padding: "7px 16px", background: "#C41E3A", color: "#fff",
-          fontFamily: "'Inter',sans-serif", fontWeight: 700, fontSize: 13,
+          fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 13,
           textDecoration: "none", opacity: 0, pointerEvents: "none",
           transition: "opacity 0.2s",
         }}
@@ -577,7 +575,7 @@ export default function Navbar() {
                         display: "flex", alignItems: "center", gap: 8,
                       }}>
                         <span style={{
-                          fontFamily: "'Inter',sans-serif",
+                          fontFamily: "var(--font-body)",
                           fontSize: 9, fontWeight: 800,
                           letterSpacing: "0.18em", textTransform: "uppercase",
                           color: "#c9a24b",
@@ -745,7 +743,7 @@ export default function Navbar() {
                   aria-expanded={mobileExpanded === item.label}
                 >
                   <span style={{
-                    fontFamily: "'Anton',sans-serif",
+                    fontFamily: "var(--font-heading)",
                     fontWeight: 400, fontSize: 22,
                     letterSpacing: "0.01em",
                     color: mobileExpanded === item.label ? "#C41E3A" : "rgba(255,255,255,0.92)",
@@ -777,7 +775,7 @@ export default function Navbar() {
                   onClick={() => setMobileOpen(false)}
                 >
                   <span style={{
-                    fontFamily: "'Anton',sans-serif",
+                    fontFamily: "var(--font-heading)",
                     fontWeight: 400, fontSize: 22,
                     letterSpacing: "0.01em",
                     color: "rgba(255,255,255,0.92)",
@@ -811,11 +809,11 @@ export default function Navbar() {
                         </span>
                       )}
                       <span>
-                        <span style={{ display: "block", fontFamily: "'Inter',sans-serif", fontWeight: 600, fontSize: 14, color: "rgba(255,255,255,0.82)" }}>
+                        <span style={{ display: "block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "rgba(255,255,255,0.82)" }}>
                           {child.label}
                         </span>
                         {child.desc && (
-                          <span style={{ display: "block", fontFamily: "'Inter',sans-serif", fontSize: 11, color: "rgba(255,255,255,0.3)", marginTop: 2 }}>
+                          <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 11, color: "rgba(255,255,255,0.3)", marginTop: 2 }}>
                             {child.desc}
                           </span>
                         )}
@@ -823,7 +821,7 @@ export default function Navbar() {
                       {child.tag && (
                         <span style={{
                           marginLeft: "auto", flexShrink: 0,
-                          fontFamily: "'Inter',sans-serif", fontSize: 9, fontWeight: 800,
+                          fontFamily: "var(--font-body)", fontSize: 9, fontWeight: 800,
                           color: "#c9a24b", border: "1px solid rgba(201,162,75,0.4)",
                           padding: "2px 7px", letterSpacing: "0.08em", textTransform: "uppercase",
                         }}>
@@ -848,7 +846,7 @@ export default function Navbar() {
               padding: "15px 24px",
               background: "linear-gradient(135deg,#C41E3A,#9b1530)",
               color: "#fff",
-              fontFamily: "'Inter',sans-serif", fontWeight: 800,
+              fontFamily: "var(--font-body)", fontWeight: 800,
               fontSize: 11.5, letterSpacing: "0.14em", textTransform: "uppercase",
               textDecoration: "none",
               boxShadow: "0 8px 28px rgba(196,30,58,0.4)",
@@ -868,7 +866,7 @@ export default function Navbar() {
               padding: "13px 24px",
               border: "1.5px solid rgba(255,255,255,0.12)",
               color: "rgba(255,255,255,0.7)",
-              fontFamily: "'Inter',sans-serif", fontWeight: 600,
+              fontFamily: "var(--font-body)", fontWeight: 600,
               fontSize: 13, letterSpacing: "0.03em",
               textDecoration: "none",
               transition: "border-color 0.2s",
@@ -887,7 +885,7 @@ export default function Navbar() {
           }}>
             <a
               href="mailto:support@digivectorhub.us"
-              style={{ fontFamily: "'Inter',sans-serif", fontSize: 11.5, color: "rgba(255,255,255,0.3)", textDecoration: "none" }}
+              style={{ fontFamily: "var(--font-body)", fontSize: 11.5, color: "rgba(255,255,255,0.3)", textDecoration: "none" }}
             >
               support@digivectorhub.us
             </a>
