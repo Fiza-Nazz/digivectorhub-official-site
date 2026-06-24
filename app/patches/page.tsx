@@ -43,7 +43,7 @@ const PATCH_TYPES = [
   },
 ];
 
-const BACKING_OPTIONS = ["Iron-On", "Velcro Hook", "Sew-On", "Adhesive", "Pin Back", "Magnetic"];
+const PATCH_FORMATS = ["DST", "PES", "Mockup PNG"];
 
 const PROCESS_STEPS = [
   { num: "I", title: "Design Approval", body: "We convert your artwork into a patch-ready mockup with accurate thread colors and sizing." },
@@ -180,7 +180,7 @@ export default function PatchesPage() {
 
   const galleryReveal = useReveal<HTMLDivElement>(0.05);
   const typesReveal = useReveal<HTMLDivElement>();
-  const backingReveal = useReveal<HTMLDivElement>();
+  const formatsReveal = useReveal<HTMLDivElement>();
   const processReveal = useReveal<HTMLDivElement>();
 
   const patchesStat = useCountUp(SITE_STATS.designsDelivered, 1500, mounted);
@@ -332,22 +332,22 @@ export default function PatchesPage() {
         </div>
       </section>
 
-      {/* ====================== SECTION 04 — BACKING OPTIONS RIBBON ====================== */}
+      {/* ====================== SECTION 04 — PATCH FORMATS ====================== */}
       <section className="relative z-10 px-6 py-16 md:px-12 lg:px-20">
         <div className="mx-auto max-w-4xl">
           <div
-            ref={backingReveal.ref}
+            ref={formatsReveal.ref}
             className={`backing-banner transition-all duration-1000 ease-out ${
-              backingReveal.visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+              formatsReveal.visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
             }`}
           >
             <div className="backing-banner-edge" />
             <div className="relative z-10">
-              <p className="backing-banner-label">Available Backing Options</p>
+              <p className="backing-banner-label">Patch Formats</p>
               <div className="backing-chip-row">
-                {BACKING_OPTIONS.map((b) => (
-                  <span key={b} className="backing-chip">
-                    {b}
+                {PATCH_FORMATS.map((f) => (
+                  <span key={f} className="backing-chip">
+                    {f}
                   </span>
                 ))}
               </div>
@@ -414,10 +414,8 @@ export default function PatchesPage() {
       </section>
 
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
-
         body {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
         }
 
         /* ============================ MESH BACKGROUND ============================ */
@@ -494,7 +492,7 @@ export default function PatchesPage() {
           color: #1a1410;
         }
         .heading-thin {
-          font-family: "Cormorant Garamond", serif;
+          font-family: var(--font-heading);
           font-style: italic;
           font-weight: 500;
           letter-spacing: 0.01em;
@@ -502,7 +500,7 @@ export default function PatchesPage() {
           color: #6b5b56;
         }
         .heading-bold {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           letter-spacing: 0.005em;
           font-size: clamp(2.4rem, 5.6vw, 3.8rem);
@@ -572,7 +570,7 @@ export default function PatchesPage() {
           text-align: center;
         }
         .seal-stat-number {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: clamp(1.5rem, 2.6vw, 1.9rem);
           color: #1a1410;
         }
@@ -610,7 +608,7 @@ export default function PatchesPage() {
           color: #c41e3a;
         }
         .section-heading {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           font-size: clamp(1.7rem, 3.4vw, 2.3rem);
           letter-spacing: 0.002em;
@@ -694,7 +692,7 @@ export default function PatchesPage() {
           position: absolute;
           top: 16px;
           left: 16px;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 12px;
           color: #c41e3a;
         }
@@ -723,7 +721,7 @@ export default function PatchesPage() {
           color: #c9a24b;
         }
         .flip-back-title {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 18px;
           color: white;
           margin-top: 8px;
@@ -791,7 +789,7 @@ export default function PatchesPage() {
           flex-direction: column;
         }
         .swatch-roman {
-          font-family: "Cormorant Garamond", serif;
+          font-family: var(--font-heading);
           font-style: italic;
           font-size: 22px;
           color: #c9a24b;
@@ -883,7 +881,7 @@ export default function PatchesPage() {
         }
         .roman-numeral {
           display: block;
-          font-family: "Cormorant Garamond", serif;
+          font-family: var(--font-heading);
           font-style: italic;
           font-size: 32px;
           color: #c9a24b;
@@ -923,7 +921,7 @@ export default function PatchesPage() {
         }
         .closing-seal-title {
           position: relative;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           font-size: clamp(1.5rem, 3vw, 2rem);
           color: #1a1410;

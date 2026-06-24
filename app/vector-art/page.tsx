@@ -32,6 +32,8 @@ const SUBJECT_OPTIONS = [
 
 const FORMAT_OPTIONS = ["AI", "EPS", "SVG", "PDF", "CDR", "DXF", "Not sure"];
 
+const DELIVERY_FORMATS = ["AI", "EPS", "SVG", "PDF", "CDR", "DXF"];
+
 const BUDGET_OPTIONS = [
   { value: "under-50", label: "Under $50" },
   { value: "50-200", label: "$50 – $200" },
@@ -232,6 +234,7 @@ export default function VectorArtPage() {
   useEffect(() => setMounted(true), []);
 
   const marqueeReveal = useReveal<HTMLDivElement>(0.05);
+  const formatsReveal = useReveal<HTMLDivElement>(0.05);
   const formReveal = useReveal<HTMLDivElement>(0.05);
 
   const heroParallaxA = useParallax(0.06);
@@ -467,9 +470,33 @@ export default function VectorArtPage() {
         </div>
       </section>
 
-      <FaqSection items={VECTOR_FAQS} sectionNum="03" />
+      {/* ========================== SECTION 03 — VECTOR ART FORMATS ===================== */}
+      <section className="relative z-10 px-6 py-16 md:px-12 lg:px-20">
+        <div className="mx-auto max-w-5xl">
+          <div
+            ref={formatsReveal.ref}
+            className={`format-banner transition-all duration-1000 ease-out ${
+              formatsReveal.visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+            }`}
+          >
+            <div className="format-banner-edge" />
+            <div className="relative z-10">
+              <p className="format-banner-label">Vector Art Formats</p>
+              <div className="format-chip-row">
+                {DELIVERY_FORMATS.map((f) => (
+                  <span key={f} className="format-chip-static">
+                    {f}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      {/* ============================ SECTION 04 — QUOTE FORM ============================ */}
+      <FaqSection items={VECTOR_FAQS} sectionNum="04" />
+
+      {/* ============================ SECTION 05 — QUOTE FORM ============================ */}
       <section className="relative z-10 px-6 pb-28 pt-12 md:px-12 lg:px-20">
         <div className="mx-auto max-w-3xl">
           <div
@@ -815,13 +842,11 @@ export default function VectorArtPage() {
       </section>
 
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
-
         .font-display {
-          font-family: "Anton", "Inter", sans-serif;
+          font-family: var(--font-heading);
         }
         body {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
         }
 
         /* ============================ MESH BACKGROUND ============================ */
@@ -919,14 +944,14 @@ export default function VectorArtPage() {
           color: #1a1410;
         }
         .heading-bold {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           letter-spacing: 0.002em;
           font-size: clamp(2.4rem, 5.6vw, 4rem);
           color: #1a1410;
         }
         .heading-thin {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           letter-spacing: 0.002em;
           font-size: clamp(2.4rem, 5.6vw, 4rem);
@@ -998,7 +1023,7 @@ export default function VectorArtPage() {
 
         /* ============================== INLINE STATS ================================ */
         .inline-stat-number {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 26px;
           color: #1a1410;
         }
@@ -1084,7 +1109,7 @@ export default function VectorArtPage() {
           color: #c41e3a;
         }
         .section-heading {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           font-size: clamp(1.7rem, 3.4vw, 2.3rem);
           letter-spacing: 0.002em;
@@ -1163,7 +1188,7 @@ export default function VectorArtPage() {
           position: absolute;
           top: 10px;
           left: 10px;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 11px;
           color: white;
           background: rgba(26, 20, 16, 0.55);
@@ -1199,6 +1224,51 @@ export default function VectorArtPage() {
         @media (max-width: 640px) {
           .marquee-fade { width: 40px; }
           .marquee-card { width: 150px; height: 180px; }
+        }
+
+        /* ================================ FORMAT BANNER ============================== */
+        .format-banner {
+          position: relative;
+          padding: 38px 36px;
+          background: linear-gradient(135deg, #1a1410 0%, #2a1c18 100%);
+          clip-path: polygon(0 22px, 22px 0, 100% 0, 100% calc(100% - 22px), calc(100% - 22px) 100%, 0 100%);
+          overflow: hidden;
+        }
+        .format-banner-edge {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          clip-path: polygon(0 22px, 22px 0, 100% 0, 100% calc(100% - 22px), calc(100% - 22px) 100%, 0 100%);
+          background: linear-gradient(135deg, rgba(196, 30, 58, 0.5), transparent 40%, transparent 60%, rgba(201, 162, 75, 0.4));
+          -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+          padding: 1.5px;
+          -webkit-mask-composite: xor;
+          mask-composite: exclude;
+        }
+        .format-banner-label {
+          font-size: 10.5px;
+          font-weight: 800;
+          letter-spacing: 0.2em;
+          text-transform: uppercase;
+          color: #c9a24b;
+          margin-bottom: 18px;
+          text-align: center;
+        }
+        .format-chip-row {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+        }
+        .format-chip-static {
+          padding: 9px 18px;
+          font-size: 12.5px;
+          font-weight: 700;
+          letter-spacing: 0.04em;
+          color: white;
+          background: rgba(255, 255, 255, 0.06);
+          border: 1px solid rgba(255, 255, 255, 0.18);
+          clip-path: polygon(7px 0, 100% 0, calc(100% - 7px) 100%, 0 100%);
         }
 
         /* ================================ FORM SHELL ================================ */

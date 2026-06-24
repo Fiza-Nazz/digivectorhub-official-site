@@ -31,7 +31,7 @@ const GALLERY_IMAGES = [
   { id: 106, src: "/image6.png", alt: "Money stack design — embroidery digitizing" },
 ] as const;
 
-const FORMATS = ["DST", "PES", "EXP", "JEF", "VP3", "XXX", "HUS", "AI / EPS"];
+const FORMATS = ["DST", "PES", "EXP", "JEF", "VP3", "XXX", "HUS"];
 
 const PROCESS_STEPS = [
   {
@@ -464,7 +464,7 @@ export default function EmbroideryDigitizingPage() {
           >
             <div className="format-banner-edge" />
             <div className="relative z-10">
-              <p className="format-banner-label">Every Format Supported</p>
+              <p className="format-banner-label">Embroidery Digitizing Formats</p>
               <div className="format-chip-row">
                 {FORMATS.map((f) => (
                   <span key={f} className="format-chip-static">
@@ -513,10 +513,8 @@ export default function EmbroideryDigitizingPage() {
       />
 
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
-
         body {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
         }
 
         /* ============================ MESH BACKGROUND ============================ */
@@ -614,7 +612,7 @@ export default function EmbroideryDigitizingPage() {
           color: #1a1410;
         }
         .heading-thin {
-          font-family: "Inter", sans-serif;
+          font-family: var(--font-body);
           font-weight: 200;
           letter-spacing: 0.1em;
           font-size: clamp(1.1rem, 2.6vw, 1.5rem);
@@ -622,7 +620,7 @@ export default function EmbroideryDigitizingPage() {
           margin-bottom: 4px;
         }
         .heading-bold {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           letter-spacing: 0.002em;
           font-size: clamp(2.2rem, 5.6vw, 4.2rem);
@@ -700,7 +698,7 @@ export default function EmbroideryDigitizingPage() {
           transition: opacity 0.7s ease, transform 0.7s ease;
         }
         .hero-stat-number {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: clamp(1.6rem, 3vw, 2.1rem);
           color: #1a1410;
         }
@@ -720,7 +718,7 @@ export default function EmbroideryDigitizingPage() {
           gap: 12px;
         }
         .section-eyebrow-num {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 13px;
           color: #c41e3a;
           letter-spacing: 0.05em;
@@ -738,7 +736,7 @@ export default function EmbroideryDigitizingPage() {
           color: #9a8a83;
         }
         .section-heading {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           font-size: clamp(1.7rem, 3.4vw, 2.4rem);
           letter-spacing: 0.002em;
@@ -770,7 +768,7 @@ export default function EmbroideryDigitizingPage() {
         }
         .service-index {
           display: block;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 13px;
           color: #c41e3a;
           letter-spacing: 0.1em;
@@ -851,7 +849,7 @@ export default function EmbroideryDigitizingPage() {
           position: absolute;
           top: 8px;
           left: 8px;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 11px;
           color: white;
           background: rgba(26, 20, 16, 0.55);
@@ -917,7 +915,7 @@ export default function EmbroideryDigitizingPage() {
           position: absolute;
           bottom: 12px;
           right: 12px;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 12px;
           color: white;
           background: rgba(196, 30, 58, 0.7);
@@ -989,7 +987,7 @@ export default function EmbroideryDigitizingPage() {
         }
         .process-number {
           display: block;
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-size: 28px;
           color: #f0d4d4;
           -webkit-text-stroke: 1px #c41e3a;
@@ -1073,7 +1071,7 @@ export default function EmbroideryDigitizingPage() {
           mask-composite: exclude;
         }
         .closing-cta-title {
-          font-family: "Anton", sans-serif;
+          font-family: var(--font-heading);
           font-weight: 400;
           font-size: clamp(1.5rem, 3vw, 2rem);
           color: white;

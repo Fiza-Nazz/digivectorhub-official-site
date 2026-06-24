@@ -8,10 +8,22 @@ import { SITE_STATS } from "@/lib/site-data";
 
 const VALUES = [
   {
-    accent: "#C41E3A",
-    title: "Precision First",
-    body: "Every stitch point and vector node placed with obsessive accuracy — machine-ready files, zero guesswork.",
+    accent: "#D4AF37",
+    title: "Free Revisions",
+    body: "Free revisions on every order until you approve the final file — no extra charge.",
     num: "01",
+    icon: (
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <path d="M14 4C8.477 4 4 8.477 4 14s4.477 10 10 10 10-4.477 10-10" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M20 4l4 4-4 4" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+      </svg>
+    ),
+  },
+  {
+    accent: "#C41E3A",
+    title: "Embroidery Digitizing Formats",
+    body: "DST, PES, EXP, JEF, VP3, XXX, and HUS — all major embroidery machine formats included at no extra cost.",
+    num: "02",
     icon: (
       <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
         <circle cx="14" cy="14" r="12" stroke="#C41E3A" strokeWidth="1.5"/>
@@ -21,39 +33,27 @@ const VALUES = [
   },
   {
     accent: "#D4AF37",
-    title: "24-Hour Turnaround",
-    body: "Tight deadlines don't scare us. Standard orders delivered within 24 hours, guaranteed.",
-    num: "02",
+    title: "Vector Art Formats",
+    body: "AI, EPS, SVG, and PDF — layered, editable vector files ready for print, signage, and production.",
+    num: "03",
     icon: (
       <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <circle cx="14" cy="14" r="12" stroke="#D4AF37" strokeWidth="1.5"/>
-        <path d="M14 8v6l4 2" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M6 22L14 6l8 16H6z" stroke="#D4AF37" strokeWidth="1.5" strokeLinejoin="round"/>
+        <path d="M10 16h8" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round"/>
       </svg>
     ),
   },
   {
     accent: "#C41E3A",
-    title: "All Formats",
-    body: "DST, PES, EXP, JEF, VP3, XXX, HUS for embroidery. AI, EPS, SVG, PDF for vectors. Whatever your machine needs.",
-    num: "03",
+    title: "Patch Formats",
+    body: "DST, PES, and mockup PNG — patch-ready digitized stitch files plus visual proofs for sample approval.",
+    num: "04",
     icon: (
       <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
         <rect x="4" y="4" width="9" height="9" stroke="#C41E3A" strokeWidth="1.5"/>
         <rect x="15" y="4" width="9" height="9" stroke="#D4AF37" strokeWidth="1.5"/>
         <rect x="4" y="15" width="9" height="9" stroke="#D4AF37" strokeWidth="1.5"/>
         <rect x="15" y="15" width="9" height="9" stroke="#C41E3A" strokeWidth="1.5"/>
-      </svg>
-    ),
-  },
-  {
-    accent: "#D4AF37",
-    title: "Free Revisions",
-    body: "Free revisions on every order until you approve the final file — no extra charge.",
-    num: "04",
-    icon: (
-      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <path d="M14 4C8.477 4 4 8.477 4 14s4.477 10 10 10 10-4.477 10-10" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round"/>
-        <path d="M20 4l4 4-4 4" stroke="#D4AF37" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
   },
@@ -118,8 +118,6 @@ export default function AboutPage() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
-
         .ab * { box-sizing: border-box; margin: 0; padding: 0; }
 
         /* ── Core reveal animations ── */
@@ -171,7 +169,7 @@ export default function AboutPage() {
         /* ── CTA button: inner glow only, button stays still ── */
         .ab-btn-primary { position:relative; overflow:hidden; display:inline-flex; align-items:center; gap:9px;
           padding:15px 36px; background:#C41E3A; color:#fff; border:none; cursor:pointer;
-          font-family:'Inter',sans-serif; font-weight:700; font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+          font-family:var(--font-body); font-weight:700; font-size:11px; letter-spacing:.18em; text-transform:uppercase;
           transition:background .25s; }
         .ab-btn-primary::after { content:''; position:absolute; inset:0; background:rgba(255,255,255,0); transition:background .25s; }
         .ab-btn-primary:hover { background:#a81a30; }
@@ -179,7 +177,7 @@ export default function AboutPage() {
 
         .ab-btn-outline { display:inline-flex; align-items:center; gap:9px;
           padding:14px 32px; background:transparent; color:#111; border:1.5px solid #111; cursor:pointer;
-          font-family:'Inter',sans-serif; font-weight:600; font-size:11px; letter-spacing:.15em; text-transform:uppercase;
+          font-family:var(--font-body); font-weight:600; font-size:11px; letter-spacing:.15em; text-transform:uppercase;
           transition:border-color .25s, color .25s; }
         .ab-btn-outline:hover { border-color:#C41E3A; color:#C41E3A; }
 
@@ -197,6 +195,8 @@ export default function AboutPage() {
 
         @media (max-width:900px) {
           .ab-hero { padding-top:120px !important; padding-bottom:72px !important; }
+          .ab-hero-inner { flex-direction:column !important; align-items:flex-start !important; gap:48px !important; }
+          .ab-hero-visual { width:100% !important; max-width:520px !important; flex:none !important; }
           .ab-container { padding-left:24px !important; padding-right:24px !important; }
           .ab-mission-section { padding:80px 0 !important; }
           .ab-values-section { padding:72px 0 !important; }
@@ -244,19 +244,21 @@ export default function AboutPage() {
           {/* Crimson glow blob bottom-left */}
           <div aria-hidden="true" style={{ position:"absolute", bottom:"-10%", left:"-5%", width:"40%", height:"60%", background:"radial-gradient(ellipse,rgba(196,30,58,.05) 0%,transparent 70%)", animation:"ab-pulse 9s ease-in-out infinite", pointerEvents:"none" }} />
 
-          <div className="ab-container" style={{ maxWidth:"1320px", margin:"0 auto", padding:"0 40px", position:"relative", zIndex:2 }}>
+          <div className="ab-hero-inner ab-container" style={{ maxWidth:"1320px", margin:"0 auto", padding:"0 40px", position:"relative", zIndex:2, display:"flex", alignItems:"center", gap:"64px" }}>
+
+            <div className="ab-hero-copy" style={{ flex:1, minWidth:0 }}>
 
             {/* Eyebrow */}
             <div style={{ animation:"ab-up .6s .05s both ease-out", display:"flex", alignItems:"center", gap:"14px", marginBottom:"28px" }}>
               <div style={{ width:"36px", height:"1px", background:"#C41E3A" }} />
-              <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"10px", letterSpacing:".28em", color:"#C41E3A", textTransform:"uppercase" }}>Est. 2018 — Fremont, CA</span>
+              <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", letterSpacing:".28em", color:"#C41E3A", textTransform:"uppercase" }}>Est. 2018 — Fremont, CA</span>
             </div>
 
             {/* Headline */}
             <div style={{ marginBottom:"32px" }}>
-              <div style={{ animation:"ab-up .8s .15s both ease-out", fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"clamp(60px,8.5vw,132px)", lineHeight:.92, letterSpacing:"-.035em", color:"#111" }}>Craft</div>
-              <div style={{ animation:"ab-up .8s .28s both ease-out", fontFamily:"'Playfair Display',serif", fontWeight:400, fontStyle:"italic", fontSize:"clamp(48px,7vw,110px)", lineHeight:.95, letterSpacing:"-.025em", color:"#C41E3A" }}>Meets</div>
-              <div style={{ animation:"ab-up .8s .40s both ease-out", fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"clamp(48px,7vw,110px)", lineHeight:.95, letterSpacing:"-.03em", color:"#111" }}>
+              <div style={{ animation:"ab-up .8s .15s both ease-out", fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(36px,4.2vw,58px)", lineHeight:1.0, letterSpacing:"-.03em", color:"#111" }}>Craft</div>
+              <div style={{ animation:"ab-up .8s .28s both ease-out", fontFamily:"var(--font-heading)", fontWeight:400, fontStyle:"italic", fontSize:"clamp(32px,3.8vw,52px)", lineHeight:1.05, letterSpacing:"-.02em", color:"#C41E3A" }}>Meets</div>
+              <div style={{ animation:"ab-up .8s .40s both ease-out", fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(36px,4.2vw,58px)", lineHeight:1.0, letterSpacing:"-.03em", color:"#111" }}>
                 Digital <span style={{ color:"#D4AF37" }}>Precision.</span>
               </div>
             </div>
@@ -265,14 +267,14 @@ export default function AboutPage() {
             <div style={{ animation:"ab-linegrow .7s .55s both ease-out", transformOrigin:"left", width:"56px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", marginBottom:"28px" }} />
 
             {/* Lead paragraph */}
-            <p style={{ animation:"ab-up .7s .6s both ease-out", fontFamily:"'Inter',sans-serif", fontWeight:300, fontSize:"17px", lineHeight:1.85, color:"#666", maxWidth:"540px", letterSpacing:".01em", marginBottom:"36px" }}>
+            <p style={{ animation:"ab-up .7s .6s both ease-out", fontFamily:"var(--font-body)", fontWeight:300, fontSize:"17px", lineHeight:1.85, color:"#666", maxWidth:"540px", letterSpacing:".01em", marginBottom:"36px" }}>
               Based in <strong style={{ fontWeight:600, color:"#111" }}>California</strong>, DigiVector Hub converts artwork into machine-ready embroidery files and pixel-perfect vectors — serving apparel brands, sports teams, and promo companies across the USA.
             </p>
 
             {/* Badge pills */}
             <div style={{ animation:"ab-up .7s .72s both ease-out", display:"flex", gap:"10px", flexWrap:"wrap", marginBottom:"40px" }}>
               {["USA-Based Team","24h Delivery","All Machines","Free Revisions"].map(b => (
-                <span key={b} style={{ display:"inline-flex", alignItems:"center", gap:"7px", padding:"8px 16px", border:"1px solid #eee", fontFamily:"'Inter',sans-serif", fontWeight:600, fontSize:"11.5px", color:"#333", letterSpacing:".04em", background:"#fff", boxShadow:"0 2px 8px rgba(0,0,0,.04)" }}>
+                <span key={b} style={{ display:"inline-flex", alignItems:"center", gap:"7px", padding:"8px 16px", border:"1px solid #eee", fontFamily:"var(--font-body)", fontWeight:600, fontSize:"11.5px", color:"#333", letterSpacing:".04em", background:"#fff", boxShadow:"0 2px 8px rgba(0,0,0,.04)" }}>
                   <span style={{ width:"5px", height:"5px", background:"#C41E3A", borderRadius:"50%", flexShrink:0 }} />
                   {b}
                 </span>
@@ -290,6 +292,42 @@ export default function AboutPage() {
               <Link href="/contact-us" style={{ textDecoration:"none" }}>
                 <button className="ab-btn-outline">Contact Us</button>
               </Link>
+            </div>
+            </div>
+
+            {/* Hero visual — embroidery sample */}
+            <div
+              className="ab-hero-visual"
+              style={{
+                flex:"0 0 420px",
+                width:"420px",
+                animation:"ab-up .85s .35s both ease-out",
+              }}
+            >
+              <div className="ab-img-wrap" style={{ position:"relative" }}>
+                <div aria-hidden="true" style={{ position:"absolute", top:"16px", left:"16px", right:"-16px", bottom:"-16px", border:"1.5px solid rgba(196,30,58,.12)", zIndex:0, pointerEvents:"none" }} />
+                <div aria-hidden="true" style={{ position:"absolute", top:"8px", left:"8px", right:"-8px", bottom:"-8px", border:"1px solid rgba(212,175,55,.10)", zIndex:0, pointerEvents:"none" }} />
+                <div aria-hidden="true" style={{ position:"absolute", top:"-8px", left:"-8px", width:"28px", height:"28px", borderTop:"3px solid #D4AF37", borderLeft:"3px solid #D4AF37", zIndex:4 }} />
+                <div aria-hidden="true" style={{ position:"absolute", bottom:"-24px", right:"-24px", width:"28px", height:"28px", borderBottom:"3px solid #C41E3A", borderRight:"3px solid #C41E3A", zIndex:4 }} />
+                <div style={{ position:"relative", zIndex:2, overflow:"hidden", background:"#fff", boxShadow:"0 24px 64px rgba(17,17,17,.08)" }}>
+                  <Image
+                    src="/emb14.png"
+                    alt="Embroidery digitizing sample — DigiVector Hub"
+                    width={640}
+                    height={640}
+                    style={{ width:"100%", height:"auto", display:"block", objectFit:"cover" }}
+                    priority
+                  />
+                  <div style={{ position:"absolute", bottom:0, left:0, right:0, padding:"20px 22px", background:"linear-gradient(0deg,rgba(10,8,6,.88) 0%,transparent 100%)" }}>
+                    <div style={{ display:"flex", alignItems:"center", gap:"10px" }}>
+                      <div style={{ width:"20px", height:"1px", background:"#D4AF37" }} />
+                      <span style={{ fontFamily:"var(--font-body)", fontSize:"9px", letterSpacing:".26em", textTransform:"uppercase", color:"rgba(255,255,255,.75)" }}>
+                        Stitch-Perfect Digitizing
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -310,12 +348,12 @@ export default function AboutPage() {
                 <div className="ab-shim-layer" />
                 {/* Number */}
                 <div style={{ overflow:"hidden" }}>
-                  <div className="ab-stat-num" style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"60px", color:s.color, lineHeight:1, letterSpacing:"-.03em",
+                  <div className="ab-stat-num" style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"60px", color:s.color, lineHeight:1, letterSpacing:"-.03em",
                     animation: statsInView.visible ? `ab-counter .55s ${i*.1+.15}s both ease-out` : "none" }}>
                     <Counter end={s.value} suffix={s.suffix} trigger={statsInView.visible} />
                   </div>
                 </div>
-                <div style={{ fontFamily:"'DM Mono',monospace", fontSize:"9.5px", letterSpacing:".22em", textTransform:"uppercase", color:"#bbb", marginTop:"10px" }}>{s.label}</div>
+                <div style={{ fontFamily:"var(--font-body)", fontSize:"9.5px", letterSpacing:".22em", textTransform:"uppercase", color:"#bbb", marginTop:"10px" }}>{s.label}</div>
                 {/* Animated underline — draws in once on scroll */}
                 <div style={{ margin:"14px auto 0", height:"1.5px", background:s.color,
                   width: statsInView.visible ? "48px" : "0",
@@ -330,7 +368,7 @@ export default function AboutPage() {
         ══════════════════════════════════════════════ */}
         <section className="ab-mission-section" ref={missionInView.ref} style={{ padding:"120px 0", background:"#fff", position:"relative", overflow:"hidden" }}>
           {/* Watermark */}
-          <div aria-hidden="true" className="ab-mission-watermark" style={{ position:"absolute", right:"-2%", top:"50%", transform:"translateY(-50%)", fontFamily:"'Playfair Display',serif", fontSize:"280px", fontWeight:900, color:"rgba(196,30,58,.028)", lineHeight:1, letterSpacing:"-.06em", userSelect:"none", pointerEvents:"none" }}>DVH</div>
+          <div aria-hidden="true" className="ab-mission-watermark" style={{ position:"absolute", right:"-2%", top:"50%", transform:"translateY(-50%)", fontFamily:"var(--font-heading)", fontSize:"280px", fontWeight:900, color:"rgba(196,30,58,.028)", lineHeight:1, letterSpacing:"-.06em", userSelect:"none", pointerEvents:"none" }}>DVH</div>
 
           <div className="ab-mission-inner ab-container" style={{ maxWidth:"1320px", margin:"0 auto", padding:"0 40px", display:"flex", alignItems:"center", gap:"80px" }}>
 
@@ -353,7 +391,7 @@ export default function AboutPage() {
                   <div style={{ position:"absolute", bottom:0, left:0, right:0, padding:"20px 22px", background:"linear-gradient(0deg,rgba(10,8,6,.88) 0%,transparent 100%)" }}>
                     <div style={{ display:"flex", alignItems:"center", gap:"10px" }}>
                       <div style={{ width:"20px", height:"1px", background:"#D4AF37" }} />
-                      <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"9px", letterSpacing:".26em", textTransform:"uppercase", color:"rgba(255,255,255,.75)" }}>Precision Embroidery — Since 2018</span>
+                      <span style={{ fontFamily:"var(--font-body)", fontSize:"9px", letterSpacing:".26em", textTransform:"uppercase", color:"rgba(255,255,255,.75)" }}>Precision Embroidery — Since 2018</span>
                     </div>
                   </div>
                 </div>
@@ -368,22 +406,22 @@ export default function AboutPage() {
 
               <div style={{ display:"flex", alignItems:"center", gap:"12px", marginBottom:"24px" }}>
                 <div style={{ width:"28px", height:"1px", background:"#C41E3A" }} />
-                <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>Our Mission</span>
+                <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>Our Mission</span>
               </div>
 
-              <h2 style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"clamp(36px,4.2vw,58px)", lineHeight:1.0, color:"#111", letterSpacing:"-.03em", marginBottom:"6px" }}>
+              <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(36px,4.2vw,58px)", lineHeight:1.0, color:"#111", letterSpacing:"-.03em", marginBottom:"6px" }}>
                 We Make Your Art
               </h2>
-              <h2 style={{ fontFamily:"'Playfair Display',serif", fontWeight:400, fontStyle:"italic", fontSize:"clamp(32px,3.8vw,52px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"24px" }}>
+              <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:400, fontStyle:"italic", fontSize:"clamp(32px,3.8vw,52px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"24px" }}>
                 Machine-Ready.
               </h2>
 
               <div style={{ width:"48px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", marginBottom:"24px" }} />
 
-              <p style={{ fontFamily:"'Inter',sans-serif", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"#666", marginBottom:"18px" }}>
+              <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"#666", marginBottom:"18px" }}>
                 DigiVector Hub was born from a simple belief: <strong style={{ fontWeight:600, color:"#111" }}>every piece of art deserves perfect fidelity</strong> — whether a logo stitched into a cap or a brand mark scaled to a billboard.
               </p>
-              <p style={{ fontFamily:"'Inter',sans-serif", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"#666", marginBottom:"32px" }}>
+              <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"#666", marginBottom:"32px" }}>
                 Our team has spent years mastering the technical side so your artwork goes from <strong style={{ fontWeight:600, color:"#111" }}>concept to production-ready file</strong> without a single stitch out of place.
               </p>
 
@@ -400,7 +438,7 @@ export default function AboutPage() {
                   <div className="ab-feat-icon" style={{ flexShrink:0, marginTop:"3px", width:"20px", height:"20px", background:"rgba(196,30,58,.07)", display:"flex", alignItems:"center", justifyContent:"center" }}>
                     <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1.5 5l2.5 2.5L8.5 2" stroke="#C41E3A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
                   </div>
-                  <span style={{ fontFamily:"'Inter',sans-serif", fontWeight:400, fontSize:"14.5px", color:"#444", lineHeight:1.65 }}>{item}</span>
+                  <span style={{ fontFamily:"var(--font-body)", fontWeight:400, fontSize:"14.5px", color:"#444", lineHeight:1.65 }}>{item}</span>
                 </div>
               ))}
 
@@ -434,9 +472,9 @@ export default function AboutPage() {
               transition:"opacity .7s ease, transform .7s cubic-bezier(.22,1,.36,1)" }}>
               <div style={{ display:"flex", alignItems:"center", gap:"12px", marginBottom:"16px" }}>
                 <div style={{ width:"28px", height:"1px", background:"#C41E3A" }} />
-                <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>What Drives Us</span>
+                <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>What Drives Us</span>
               </div>
-              <h2 style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"clamp(36px,4.5vw,58px)", lineHeight:1.0, color:"#111", letterSpacing:"-.03em" }}>
+              <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(36px,4.5vw,58px)", lineHeight:1.0, color:"#111", letterSpacing:"-.03em" }}>
                 Our Core <em style={{ color:"#C41E3A", fontWeight:400 }}>Values.</em>
               </h2>
               <div style={{ width:"48px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", marginTop:"18px" }} />
@@ -450,11 +488,11 @@ export default function AboutPage() {
                   transition:`opacity .65s ${i*.12}s ease, transform .65s ${i*.12}s cubic-bezier(.22,1,.36,1)` }}>
 
                   {/* Ghost number */}
-                  <div style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"64px", color:`${v.accent}09`, lineHeight:1, letterSpacing:"-.05em", marginBottom:"-12px" }}>{v.num}</div>
+                  <div style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"64px", color:`${v.accent}09`, lineHeight:1, letterSpacing:"-.05em", marginBottom:"-12px" }}>{v.num}</div>
                   {/* Icon */}
                   <div style={{ marginBottom:"16px" }}>{v.icon}</div>
-                  <h3 style={{ fontFamily:"'Playfair Display',serif", fontWeight:700, fontSize:"24px", color:"#111", letterSpacing:"-.01em", marginBottom:"12px" }}>{v.title}</h3>
-                  <p style={{ fontFamily:"'Inter',sans-serif", fontWeight:300, fontSize:"14.5px", color:"#777", lineHeight:1.8 }}>{v.body}</p>
+                  <h3 style={{ fontFamily:"var(--font-heading)", fontWeight:700, fontSize:"24px", color:"#111", letterSpacing:"-.01em", marginBottom:"12px" }}>{v.title}</h3>
+                  <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"#777", lineHeight:1.8 }}>{v.body}</p>
                   {/* Accent line — grows on hover via CSS only */}
                   <div className="ab-accent-line" style={{ marginTop:"24px", height:"1.5px", background:`linear-gradient(90deg,${v.accent},transparent)` }} />
                 </div>
@@ -475,9 +513,9 @@ export default function AboutPage() {
               transition:"opacity .75s ease, transform .75s cubic-bezier(.22,1,.36,1)" }}>
               <div style={{ display:"flex", alignItems:"center", gap:"12px", marginBottom:"18px" }}>
                 <div style={{ width:"28px", height:"1px", background:"#C41E3A" }} />
-                <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>Our Journey</span>
+                <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>Our Journey</span>
               </div>
-              <h2 style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"clamp(38px,4.8vw,64px)", lineHeight:.95, color:"#111", letterSpacing:"-.03em" }}>
+              <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(38px,4.8vw,64px)", lineHeight:.95, color:"#111", letterSpacing:"-.03em" }}>
                 From a Single Digitizer<br /><em style={{ color:"#C41E3A", fontWeight:400 }}>to 2,000+ Designs.</em>
               </h2>
               <div style={{ width:"48px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", marginTop:"20px" }} />
@@ -499,8 +537,8 @@ export default function AboutPage() {
                   <div className="ab-tl-left" style={{ flex:1, textAlign:"right", paddingRight:"44px" }}>
                     {m.side === "left" && (
                       <>
-                        <div style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"30px", color:i%2===0?"#C41E3A":"#D4AF37", lineHeight:1, marginBottom:"8px" }}>{m.year}</div>
-                        <p style={{ fontFamily:"'Inter',sans-serif", fontWeight:300, fontSize:"14.5px", color:"#666", lineHeight:1.7 }}>{m.event}</p>
+                        <div style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"30px", color:i%2===0?"#C41E3A":"#D4AF37", lineHeight:1, marginBottom:"8px" }}>{m.year}</div>
+                        <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"#666", lineHeight:1.7 }}>{m.event}</p>
                       </>
                     )}
                   </div>
@@ -510,7 +548,7 @@ export default function AboutPage() {
                     <div className="ab-tl-dot" style={{ width:"48px", height:"48px", border:`2px solid ${i%2===0?"#C41E3A":"#D4AF37"}`, background: i%2===0?"#C41E3A":"#fff", display:"flex", alignItems:"center", justifyContent:"center",
                       transform: timelineInView.visible ? "rotate(45deg) scale(1)" : "rotate(45deg) scale(0)",
                       transition:`transform .5s ${i*.14+.2}s cubic-bezier(.34,1.56,.64,1)` }}>
-                      <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"9px", fontWeight:500, color: i%2===0?"#fff":"#D4AF37", transform:"rotate(-45deg)", letterSpacing:".04em" }}>{m.year.slice(2)}</span>
+                      <span style={{ fontFamily:"var(--font-body)", fontSize:"9px", fontWeight:500, color: i%2===0?"#fff":"#D4AF37", transform:"rotate(-45deg)", letterSpacing:".04em" }}>{m.year.slice(2)}</span>
                     </div>
                   </div>
 
@@ -518,8 +556,8 @@ export default function AboutPage() {
                   <div className="ab-tl-right" style={{ flex:1, textAlign:"left", paddingLeft:"44px" }}>
                     {m.side === "right" && (
                       <>
-                        <div style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"30px", color:i%2===0?"#C41E3A":"#D4AF37", lineHeight:1, marginBottom:"8px" }}>{m.year}</div>
-                        <p style={{ fontFamily:"'Inter',sans-serif", fontWeight:300, fontSize:"14.5px", color:"#666", lineHeight:1.7 }}>{m.event}</p>
+                        <div style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"30px", color:i%2===0?"#C41E3A":"#D4AF37", lineHeight:1, marginBottom:"8px" }}>{m.year}</div>
+                        <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"#666", lineHeight:1.7 }}>{m.event}</p>
                       </>
                     )}
                   </div>
@@ -546,20 +584,20 @@ export default function AboutPage() {
 
             <div style={{ display:"inline-flex", alignItems:"center", gap:"12px", marginBottom:"28px" }}>
               <div style={{ width:"28px", height:"1px", background:"#C41E3A" }} />
-              <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>Ready to Start</span>
+              <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", letterSpacing:".28em", textTransform:"uppercase", color:"#C41E3A" }}>Ready to Start</span>
               <div style={{ width:"28px", height:"1px", background:"#C41E3A" }} />
             </div>
 
-            <h2 style={{ fontFamily:"'Playfair Display',serif", fontWeight:900, fontSize:"clamp(42px,6vw,78px)", lineHeight:.95, color:"#111", letterSpacing:"-.03em", marginBottom:"8px" }}>
+            <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"clamp(42px,6vw,78px)", lineHeight:.95, color:"#111", letterSpacing:"-.03em", marginBottom:"8px" }}>
               Let's Turn Your Art
             </h2>
-            <h2 style={{ fontFamily:"'Playfair Display',serif", fontWeight:400, fontStyle:"italic", fontSize:"clamp(36px,5vw,68px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"28px" }}>
+            <h2 style={{ fontFamily:"var(--font-heading)", fontWeight:400, fontStyle:"italic", fontSize:"clamp(36px,5vw,68px)", lineHeight:1.05, color:"#C41E3A", letterSpacing:"-.02em", marginBottom:"28px" }}>
               Into Something Real.
             </h2>
 
             <div style={{ width:"48px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", margin:"0 auto 28px" }} />
 
-            <p style={{ fontFamily:"'Inter',sans-serif", fontWeight:300, fontSize:"16.5px", color:"#777", lineHeight:1.85, maxWidth:"520px", margin:"0 auto 44px" }}>
+            <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16.5px", color:"#777", lineHeight:1.85, maxWidth:"520px", margin:"0 auto 44px" }}>
               Upload your artwork and get a digitized or vectorized file back within 24 hours. Embroidery from {PRICING_FROM.embroidery} {PRICING_FROM.embroideryUnit} · vector art from {PRICING_FROM.vector}.
             </p>
 
@@ -580,7 +618,7 @@ export default function AboutPage() {
               {["No hidden fees","100% satisfaction guarantee","24h delivery"].map((t, i) => (
                 <span key={t} style={{ display:"flex", alignItems:"center", gap:"7px" }}>
                   <span style={{ width:"4px", height:"4px", background:"#C41E3A", borderRadius:"50%", flexShrink:0 }} />
-                  <span style={{ fontFamily:"'DM Mono',monospace", fontSize:"10px", color:"#bbb", letterSpacing:".1em" }}>{t}</span>
+                  <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", color:"#bbb", letterSpacing:".1em" }}>{t}</span>
                   {i < 2 && <span style={{ color:"#e0e0e0" }}>·</span>}
                 </span>
               ))}
