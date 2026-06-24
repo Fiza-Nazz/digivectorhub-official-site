@@ -7,6 +7,14 @@
   --foreground: #171717;
   --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
   --font-body: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  /* Body copy — readable but softer than headings (#111) */
+  --text-body: #525252;
+  --text-secondary: #5c5c5c;
+  --text-muted: #666666;
+  --text-caption: #757575;
+  --text-warm: #5f524c;
+  --text-warm-muted: #756860;
+  --text-warm-hint: #958580;
 }
 
 @theme inline {

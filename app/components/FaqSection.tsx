@@ -93,7 +93,7 @@ export default function FaqSection({
           font-size: 13.5px;
           font-weight: 300;
           line-height: 1.7;
-          color: #7a6962;
+          color: var(--text-warm);
         }
         @media (prefers-reduced-motion: reduce) {
           .dv-faq-icon, .dv-faq-answer { transition: none !important; }

@@ -708,7 +708,7 @@ export default function EmbroideryDigitizingPage() {
           font-weight: 300;
           letter-spacing: 0.1em;
           text-transform: uppercase;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
         }
 
         /* ================================ SECTION HEADS ============================== */
@@ -733,7 +733,7 @@ export default function EmbroideryDigitizingPage() {
           font-weight: 800;
           letter-spacing: 0.18em;
           text-transform: uppercase;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
         }
         .section-heading {
           font-family: var(--font-heading);
@@ -785,7 +785,7 @@ export default function EmbroideryDigitizingPage() {
           font-size: 13.5px;
           font-weight: 300;
           line-height: 1.65;
-          color: #7a6962;
+          color: var(--text-warm);
         }
 
         /* ================================= GALLERY =================================== */
@@ -1003,7 +1003,7 @@ export default function EmbroideryDigitizingPage() {
           font-size: 13px;
           font-weight: 300;
           line-height: 1.6;
-          color: #7a6962;
+          color: var(--text-warm);
         }
 
         /* ================================= FORMATS ==================================== */

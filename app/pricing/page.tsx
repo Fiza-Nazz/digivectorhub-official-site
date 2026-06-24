@@ -784,7 +784,7 @@ export default function PricingPage() {
         }
         .stat-label {
           margin-top: 3px; font-size: 10px; font-weight: 300;
-          letter-spacing: 0.1em; text-transform: uppercase; color: #9a8a83;
+          letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-warm-muted);
         }
 
         /* ============================== TAB SWITCHER ============================== */
@@ -797,7 +797,7 @@ export default function PricingPage() {
         .tab-btn {
           display: flex; align-items: center; gap: 8px;
           padding: 13px 26px; font-size: 13px; font-weight: 700;
-          letter-spacing: 0.02em; color: #9a8a83;
+          letter-spacing: 0.02em; color: var(--text-warm-muted);
           background: white; border: none; cursor: pointer;
           transition: background 0.25s ease, color 0.25s ease;
         }
@@ -815,7 +815,7 @@ export default function PricingPage() {
         .section-eyebrow-line { width: 28px; height: 1.5px; background: #c41e3a; }
         .section-eyebrow-label {
           font-size: 10.5px; font-weight: 800; letter-spacing: 0.18em;
-          text-transform: uppercase; color: #9a8a83;
+          text-transform: uppercase; color: var(--text-warm-muted);
         }
         .section-heading {
           font-family: var(--font-heading); font-weight: 400;
@@ -855,11 +855,11 @@ export default function PricingPage() {
         .stitch-row-head {
           background: rgba(252,250,248,0.9) !important;
           font-size: 10px; font-weight: 800; letter-spacing: 0.12em;
-          text-transform: uppercase; color: #9a8a83; padding: 10px 24px;
+          text-transform: uppercase; color: var(--text-warm-muted); padding: 10px 24px;
           border-bottom: 1px solid #f0dcd6;
         }
         .stitch-cell-count { font-weight: 700; color: #1a1410; }
-        .stitch-cell-size { font-weight: 300; color: #7a6962; }
+        .stitch-cell-size { font-weight: 300; color: var(--text-warm); }
         .stitch-cell-price {
           font-family: var(--font-heading); font-size: 16px;
           color: #c41e3a; letter-spacing: 0.02em;
@@ -923,7 +923,7 @@ export default function PricingPage() {
         }
         .pricing-description {
           font-size: 13px; font-weight: 300; line-height: 1.6;
-          color: #7a6962; margin-bottom: 18px;
+          color: var(--text-warm); margin-bottom: 18px;
         }
         .pricing-price-row {
           display: flex; align-items: baseline; gap: 8px; margin-bottom: 18px;
@@ -933,7 +933,7 @@ export default function PricingPage() {
           color: #c41e3a; line-height: 1;
         }
         .pricing-unit {
-          font-size: 12px; font-weight: 400; color: #9a8a83;
+          font-size: 12px; font-weight: 400; color: var(--text-warm-muted);
         }
         .pricing-divider {
           height: 1px; background: #f0dcd6; margin-bottom: 16px;
@@ -959,7 +959,7 @@ export default function PricingPage() {
         }
         .pricing-footer-item {
           display: flex; align-items: center; gap: 5px;
-          font-size: 11.5px; font-weight: 600; color: #9a8a83;
+          font-size: 11.5px; font-weight: 600; color: var(--text-warm-muted);
         }
         .pricing-footer-sep {
           width: 4px; height: 4px; background: #e3c2bd; transform: rotate(45deg);
@@ -1018,7 +1018,7 @@ export default function PricingPage() {
           color: #1a1410; margin-bottom: 8px; line-height: 1.2;
         }
         .custom-quote-body {
-          font-size: 13.5px; font-weight: 300; line-height: 1.6; color: #7a6962;
+          font-size: 13.5px; font-weight: 300; line-height: 1.6; color: var(--text-warm);
           max-width: 520px;
         }
 

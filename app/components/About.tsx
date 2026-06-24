@@ -267,7 +267,7 @@ export default function AboutPage() {
             <div style={{ animation:"ab-linegrow .7s .55s both ease-out", transformOrigin:"left", width:"56px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", marginBottom:"28px" }} />
 
             {/* Lead paragraph */}
-            <p style={{ animation:"ab-up .7s .6s both ease-out", fontFamily:"var(--font-body)", fontWeight:300, fontSize:"17px", lineHeight:1.85, color:"#666", maxWidth:"540px", letterSpacing:".01em", marginBottom:"36px" }}>
+            <p style={{ animation:"ab-up .7s .6s both ease-out", fontFamily:"var(--font-body)", fontWeight:300, fontSize:"17px", lineHeight:1.85, color:"var(--text-body)", maxWidth:"540px", letterSpacing:".01em", marginBottom:"36px" }}>
               Based in <strong style={{ fontWeight:600, color:"#111" }}>California</strong>, DigiVector Hub converts artwork into machine-ready embroidery files and pixel-perfect vectors — serving apparel brands, sports teams, and promo companies across the USA.
             </p>
 
@@ -353,7 +353,7 @@ export default function AboutPage() {
                     <Counter end={s.value} suffix={s.suffix} trigger={statsInView.visible} />
                   </div>
                 </div>
-                <div style={{ fontFamily:"var(--font-body)", fontSize:"9.5px", letterSpacing:".22em", textTransform:"uppercase", color:"#bbb", marginTop:"10px" }}>{s.label}</div>
+                <div style={{ fontFamily:"var(--font-body)", fontSize:"9.5px", letterSpacing:".22em", textTransform:"uppercase", color:"var(--text-caption)", marginTop:"10px" }}>{s.label}</div>
                 {/* Animated underline — draws in once on scroll */}
                 <div style={{ margin:"14px auto 0", height:"1.5px", background:s.color,
                   width: statsInView.visible ? "48px" : "0",
@@ -418,10 +418,10 @@ export default function AboutPage() {
 
               <div style={{ width:"48px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", marginBottom:"24px" }} />
 
-              <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"#666", marginBottom:"18px" }}>
+              <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"var(--text-body)", marginBottom:"18px" }}>
                 DigiVector Hub was born from a simple belief: <strong style={{ fontWeight:600, color:"#111" }}>every piece of art deserves perfect fidelity</strong> — whether a logo stitched into a cap or a brand mark scaled to a billboard.
               </p>
-              <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"#666", marginBottom:"32px" }}>
+              <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16px", lineHeight:1.9, color:"var(--text-body)", marginBottom:"32px" }}>
                 Our team has spent years mastering the technical side so your artwork goes from <strong style={{ fontWeight:600, color:"#111" }}>concept to production-ready file</strong> without a single stitch out of place.
               </p>
 
@@ -492,7 +492,7 @@ export default function AboutPage() {
                   {/* Icon */}
                   <div style={{ marginBottom:"16px" }}>{v.icon}</div>
                   <h3 style={{ fontFamily:"var(--font-heading)", fontWeight:700, fontSize:"24px", color:"#111", letterSpacing:"-.01em", marginBottom:"12px" }}>{v.title}</h3>
-                  <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"#777", lineHeight:1.8 }}>{v.body}</p>
+                  <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"var(--text-secondary)", lineHeight:1.8 }}>{v.body}</p>
                   {/* Accent line — grows on hover via CSS only */}
                   <div className="ab-accent-line" style={{ marginTop:"24px", height:"1.5px", background:`linear-gradient(90deg,${v.accent},transparent)` }} />
                 </div>
@@ -538,7 +538,7 @@ export default function AboutPage() {
                     {m.side === "left" && (
                       <>
                         <div style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"30px", color:i%2===0?"#C41E3A":"#D4AF37", lineHeight:1, marginBottom:"8px" }}>{m.year}</div>
-                        <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"#666", lineHeight:1.7 }}>{m.event}</p>
+                        <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"var(--text-body)", lineHeight:1.7 }}>{m.event}</p>
                       </>
                     )}
                   </div>
@@ -557,7 +557,7 @@ export default function AboutPage() {
                     {m.side === "right" && (
                       <>
                         <div style={{ fontFamily:"var(--font-heading)", fontWeight:900, fontSize:"30px", color:i%2===0?"#C41E3A":"#D4AF37", lineHeight:1, marginBottom:"8px" }}>{m.year}</div>
-                        <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"#666", lineHeight:1.7 }}>{m.event}</p>
+                        <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"14.5px", color:"var(--text-body)", lineHeight:1.7 }}>{m.event}</p>
                       </>
                     )}
                   </div>
@@ -597,7 +597,7 @@ export default function AboutPage() {
 
             <div style={{ width:"48px", height:"2px", background:"linear-gradient(90deg,#C41E3A,#D4AF37)", margin:"0 auto 28px" }} />
 
-            <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16.5px", color:"#777", lineHeight:1.85, maxWidth:"520px", margin:"0 auto 44px" }}>
+            <p style={{ fontFamily:"var(--font-body)", fontWeight:300, fontSize:"16.5px", color:"var(--text-secondary)", lineHeight:1.85, maxWidth:"520px", margin:"0 auto 44px" }}>
               Upload your artwork and get a digitized or vectorized file back within 24 hours. Embroidery from {PRICING_FROM.embroidery} {PRICING_FROM.embroideryUnit} · vector art from {PRICING_FROM.vector}.
             </p>
 
@@ -618,7 +618,7 @@ export default function AboutPage() {
               {["No hidden fees","100% satisfaction guarantee","24h delivery"].map((t, i) => (
                 <span key={t} style={{ display:"flex", alignItems:"center", gap:"7px" }}>
                   <span style={{ width:"4px", height:"4px", background:"#C41E3A", borderRadius:"50%", flexShrink:0 }} />
-                  <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", color:"#bbb", letterSpacing:".1em" }}>{t}</span>
+                  <span style={{ fontFamily:"var(--font-body)", fontSize:"10px", color:"var(--text-caption)", letterSpacing:".1em" }}>{t}</span>
                   {i < 2 && <span style={{ color:"#e0e0e0" }}>·</span>}
                 </span>
               ))}

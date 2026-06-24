@@ -296,13 +296,13 @@ export default function ServicesSection() {
         .sv2-card:hover .sv2-card-icon { transform: scale(1.08) rotate(-4deg); }
         .sv2-card-title { font-size: 24px; font-weight: 800; color: #111; margin-bottom: 4px; line-height: 1.15; }
         .sv2-card-tagline { font-size: 12.5px; color: #b8860b; font-weight: 600; letter-spacing: 0.03em; margin-bottom: 14px; }
-        .sv2-card-desc { font-size: 13.5px; line-height: 1.7; color: rgba(17,17,17,0.55); font-weight: 300; margin-bottom: 20px; }
+        .sv2-card-desc { font-size: 13.5px; line-height: 1.7; color: rgba(17,17,17,0.70); font-weight: 300; margin-bottom: 20px; }
 
         .sv2-card-highlights { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-bottom: 22px; }
-        .sv2-card-highlights li { display: flex; align-items: center; gap: 9px; font-size: 12.5px; color: rgba(17,17,17,0.68); font-weight: 500; }
+        .sv2-card-highlights li { display: flex; align-items: center; gap: 9px; font-size: 12.5px; color: rgba(17,17,17,0.78); font-weight: 500; }
 
         .sv2-card-formats { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 26px; }
-        .sv2-format-pill { font-size: 10.5px; padding: 5px 10px; border-radius: 6px; background: #faf7f2; border: 1px solid rgba(17,17,17,0.08); color: rgba(17,17,17,0.55); letter-spacing: 0.04em; }
+        .sv2-format-pill { font-size: 10.5px; padding: 5px 10px; border-radius: 6px; background: #faf7f2; border: 1px solid rgba(17,17,17,0.08); color: rgba(17,17,17,0.70); letter-spacing: 0.04em; }
 
         .sv2-card-footer { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; padding-top: 18px; border-top: 1px solid rgba(17,17,17,0.07); }
         .sv2-price { display: flex; align-items: baseline; gap: 6px; }
@@ -310,7 +310,7 @@ export default function ServicesSection() {
         .sv2-price-unit { font-size: 11px; color: rgba(17,17,17,0.4); }
         .sv2-price-tiers { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 4px; }
         .sv2-price-tier-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-        .sv2-tier-label { font-size: 11px; color: rgba(17,17,17,0.55); line-height: 1.35; flex: 1; min-width: 0; }
+        .sv2-tier-label { font-size: 11px; color: rgba(17,17,17,0.70); line-height: 1.35; flex: 1; min-width: 0; }
         .sv2-tier-price { font-size: 16px !important; font-weight: 800 !important; color: #C41E3A; white-space: nowrap; flex-shrink: 0; }
         .sv2-turnaround { font-size: 10.5px; color: rgba(17,17,17,0.4); margin-top: 3px; letter-spacing: 0.03em; }
 
@@ -340,7 +340,7 @@ export default function ServicesSection() {
         }
         .sv2-process-step:hover .sv2-process-num { transform: translateY(-4px) scale(1.06); background: linear-gradient(135deg,#C41E3A,#a01830); color: #fff; border-color: transparent; box-shadow: 0 16px 30px rgba(196,30,58,0.3); }
         .sv2-process-title { font-size: 14.5px; font-weight: 700; color: #111; margin-bottom: 6px; }
-        .sv2-process-detail { font-size: 12px; color: rgba(17,17,17,0.5); line-height: 1.6; font-weight: 300; }
+        .sv2-process-detail { font-size: 12px; color: rgba(17,17,17,0.65); line-height: 1.6; font-weight: 300; }
 
         @media (max-width: 980px) {
           .sv2-section { padding: 80px 20px 100px !important; }
@@ -412,7 +412,7 @@ export default function ServicesSection() {
 
             <div style={{ width: "60px", height: "2px", background: "linear-gradient(90deg,#C41E3A,#D4AF37)", margin: "0 auto 28px", animation: "sv2-line-draw 1.2s 0.3s both" }} />
 
-            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.55)", fontWeight: 300, maxWidth: "560px", margin: "0 auto" }}>
+            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.70)", fontWeight: 300, maxWidth: "560px", margin: "0 auto" }}>
               Three disciplines, one studio standard: precise, fast, and built to run clean on the machines you actually use.
             </p>
           </div>

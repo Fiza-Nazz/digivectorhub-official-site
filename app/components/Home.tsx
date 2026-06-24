@@ -302,11 +302,11 @@ function EmbroideryVisual() {
               {/* Clamp body */}
               <rect x="-16" y="-8" width="32" height="20" rx="4" fill="url(#wood_outer)" stroke="rgba(0,0,0,0.2)" strokeWidth="1"/>
               {/* Screw head */}
-              <circle cx="0" cy="4" r="9" fill="linear-gradient(135deg,#e0e0e0,#aaa)" stroke="#888" strokeWidth="0.8"/>
+              <circle cx="0" cy="4" r="9" fill="linear-gradient(135deg,#e0e0e0,#aaa)" stroke="var(--text-muted)" strokeWidth="0.8"/>
               <circle cx="0" cy="4" r="9" fill="#d4d4d4"/>
-              <circle cx="0" cy="4" r="9" fill="none" stroke="#bbb" strokeWidth="1"/>
-              <line x1="-5" y1="4" x2="5" y2="4" stroke="#888" strokeWidth="1.5" strokeLinecap="round"/>
-              <line x1="0" y1="-1" x2="0" y2="9" stroke="#888" strokeWidth="1.5" strokeLinecap="round"/>
+              <circle cx="0" cy="4" r="9" fill="none" stroke="var(--text-caption)" strokeWidth="1"/>
+              <line x1="-5" y1="4" x2="5" y2="4" stroke="var(--text-muted)" strokeWidth="1.5" strokeLinecap="round"/>
+              <line x1="0" y1="-1" x2="0" y2="9" stroke="var(--text-muted)" strokeWidth="1.5" strokeLinecap="round"/>
             </g>
           </svg>
         </div>
@@ -407,7 +407,7 @@ function EmbroideryVisual() {
             zIndex: 20,
           }}>
             <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: 22, color: "#C41E3A", lineHeight: 1, letterSpacing: "-0.02em" }}>{b.val}</div>
-            <div style={{ fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 9, letterSpacing: "0.1em", textTransform: "uppercase", color: "#aaa", marginTop: 3 }}>{b.sub}</div>
+            <div style={{ fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 9, letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--text-caption)", marginTop: 3 }}>{b.sub}</div>
           </div>
         ))}
 
@@ -499,7 +499,7 @@ export default function HeroSection() {
 
               <div style={{ animation:"h_up 0.6s 0.28s both ease-out",width:56,height:2,background:"linear-gradient(90deg,#C41E3A,#D4AF37)",margin:"24px 0" }} />
 
-              <p style={{ animation:"h_up 0.7s 0.36s both ease-out",fontFamily:"var(--font-body)",fontWeight:300,fontSize:17.5,lineHeight:1.85,color:"#555",maxWidth:500,letterSpacing:"0.01em",marginBottom:36 }}>
+              <p style={{ animation:"h_up 0.7s 0.36s both ease-out",fontFamily:"var(--font-body)",fontWeight:300,fontSize:17.5,lineHeight:1.85,color:"var(--text-body)",maxWidth:500,letterSpacing:"0.01em",marginBottom:36 }}>
                 Embroidery digitizing, vector art & custom patches for brands, teams & apparel businesses. Starting at <strong style={{ fontWeight:700,color:"#111" }}>$5</strong> — free revisions, all machine formats.
               </p>
 
@@ -522,9 +522,9 @@ export default function HeroSection() {
                     View Services
                   </button>
                 </Link>
-                <Link href="/contact-us" style={{ textDecoration:"none",display:"inline-flex",alignItems:"center",gap:6,fontFamily:"var(--font-body)",fontWeight:600,fontSize:12,letterSpacing:"0.06em",color:"#888",transition:"color 0.2s" }}
+                <Link href="/contact-us" style={{ textDecoration:"none",display:"inline-flex",alignItems:"center",gap:6,fontFamily:"var(--font-body)",fontWeight:600,fontSize:12,letterSpacing:"0.06em",color:"var(--text-muted)",transition:"color 0.2s" }}
                   onMouseEnter={e=>(e.currentTarget as HTMLAnchorElement).style.color="#C41E3A"}
-                  onMouseLeave={e=>(e.currentTarget as HTMLAnchorElement).style.color="#888"}>
+                  onMouseLeave={e=>(e.currentTarget as HTMLAnchorElement).style.color="var(--text-muted)"}>
                   Contact Us
                   <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true"><path d="M2 5.5h7M5.5 2L9 5.5 5.5 9" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/></svg>
                 </Link>
@@ -535,10 +535,10 @@ export default function HeroSection() {
                 {[{v:"98%",l:"Satisfaction"},{v:"500+",l:"USA Clients"},{v:"24h",l:"Turnaround"}].map((s,i) => (
                   <div key={i} style={{ padding:"10px 18px",border:"1px solid #eee",background:"#fafafa",textAlign:"center",minWidth:86 }}>
                     <div style={{ fontFamily:"var(--font-heading)",fontWeight:700,fontSize:22,color:"#C41E3A",lineHeight:1 }}>{s.v}</div>
-                    <div style={{ fontFamily:"var(--font-body)",fontWeight:600,fontSize:9,letterSpacing:"0.1em",textTransform:"uppercase",color:"#999",marginTop:4 }}>{s.l}</div>
+                    <div style={{ fontFamily:"var(--font-body)",fontWeight:600,fontSize:9,letterSpacing:"0.1em",textTransform:"uppercase",color:"var(--text-caption)",marginTop:4 }}>{s.l}</div>
                   </div>
                 ))}
-                <span style={{ fontFamily:"var(--font-body)",fontSize:12.5,color:"#777",fontWeight:400 }}>San Leandro, California</span>
+                <span style={{ fontFamily:"var(--font-body)",fontSize:12.5,color:"var(--text-secondary)",fontWeight:400 }}>San Leandro, California</span>
               </div>
             </div>
 
@@ -571,7 +571,7 @@ export default function HeroSection() {
                 <div style={{ fontFamily:"var(--font-heading)",fontWeight:700,fontSize:"clamp(36px,3.8vw,52px)",color:s.color,lineHeight:1,letterSpacing:"-0.025em" }}>
                   <Counter value={s.value} suffix={s.suffix} trigger={stats.visible} />
                 </div>
-                <div style={{ fontFamily:"var(--font-body)",fontWeight:600,fontSize:10.5,letterSpacing:"0.14em",textTransform:"uppercase",color:"#999",marginTop:8 }}>{s.label}</div>
+                <div style={{ fontFamily:"var(--font-body)",fontWeight:600,fontSize:10.5,letterSpacing:"0.14em",textTransform:"uppercase",color:"var(--text-caption)",marginTop:8 }}>{s.label}</div>
                 <div style={{ margin:"10px auto 0",height:1.5,background:s.color,width:stats.visible?"36px":"0",transition:`width 0.8s ${i*.1+.3}s ease` }} />
               </div>
             ))}

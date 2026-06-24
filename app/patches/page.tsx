@@ -497,7 +497,7 @@ export default function PatchesPage() {
           font-weight: 500;
           letter-spacing: 0.01em;
           font-size: clamp(1.6rem, 3.4vw, 2.3rem);
-          color: #6b5b56;
+          color: var(--text-warm);
         }
         .heading-bold {
           font-family: var(--font-heading);
@@ -580,7 +580,7 @@ export default function PatchesPage() {
           font-weight: 300;
           letter-spacing: 0.1em;
           text-transform: uppercase;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
           white-space: nowrap;
         }
         .seal-divider-ornament {
@@ -703,7 +703,7 @@ export default function PatchesPage() {
           font-weight: 600;
           letter-spacing: 0.08em;
           text-transform: uppercase;
-          color: #b8a8a2;
+          color: var(--text-warm-hint);
         }
         .flip-face-back {
           background: linear-gradient(160deg, #1a1410, #2a1c18);
@@ -806,7 +806,7 @@ export default function PatchesPage() {
           font-size: 13px;
           font-weight: 300;
           line-height: 1.6;
-          color: #7a6962;
+          color: var(--text-warm);
           flex: 1;
         }
         .swatch-tag {
@@ -897,7 +897,7 @@ export default function PatchesPage() {
           font-size: 13px;
           font-weight: 300;
           line-height: 1.6;
-          color: #7a6962;
+          color: var(--text-warm);
         }
 
         /* ============================== CLOSING SEAL ================================= */
@@ -932,7 +932,7 @@ export default function PatchesPage() {
           font-size: 14.5px;
           font-weight: 300;
           line-height: 1.6;
-          color: #7a6962;
+          color: var(--text-warm);
           margin-bottom: 28px;
           max-width: 440px;
           margin-left: auto;

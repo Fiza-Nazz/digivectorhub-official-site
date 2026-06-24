@@ -194,7 +194,7 @@ export default function Navbar() {
         /* Chevron */
         .nb-chevron {
           transition: transform 0.25s ease, color 0.22s ease;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
         }
         .nb-link:hover .nb-chevron,
         .nb-link.nb-active .nb-chevron {

@@ -275,7 +275,7 @@ export default function QuoteSection() {
         .qs2-feat:hover .qs2-feat-icon { background:linear-gradient(135deg,#C41E3A,#a01830); color:#fff; transform:scale(1.1) rotate(-5deg); }
         .qs2-feat:hover .qs2-feat-stat { color:#b8860b; }
         .qs2-feat-icon { width:44px; height:44px; border-radius:10px; background:rgba(196,30,58,0.1); color:#C41E3A; display:flex; align-items:center; justify-content:center; transition:all 0.4s cubic-bezier(0.16,1,0.3,1); flex-shrink:0; }
-        .qs2-feat-stat { font-family:var(--font-body); font-size:11px; font-weight:500; color:#999; letter-spacing:0.08em; transition:color 0.3s ease; }
+        .qs2-feat-stat { font-family:var(--font-body); font-size:11px; font-weight:500; color:var(--text-caption); letter-spacing:0.08em; transition:color 0.3s ease; }
 
         .qs2-input { width:100%; padding:14px 16px; font-family:var(--font-body); font-size:14px; font-weight:400; color:#111; background:#ffffff; border:1px solid rgba(17,17,17,0.14); transition:all 0.3s ease; outline:none; }
         .qs2-input::placeholder { color:rgba(17,17,17,0.32); }
@@ -299,7 +299,7 @@ export default function QuoteSection() {
         .qs2-rm { width:26px; height:26px; border-radius:50%; border:none; background:transparent; color:rgba(17,17,17,0.4); cursor:pointer; display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:all 0.25s ease; }
         .qs2-rm:hover { background:rgba(196,30,58,0.12); color:#C41E3A; transform:rotate(90deg); }
 
-        .qs2-label { display:block; font-size:11px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:rgba(17,17,17,0.55); margin-bottom:10px; }
+        .qs2-label { display:block; font-size:11px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:rgba(17,17,17,0.70); margin-bottom:10px; }
 
         @media (max-width:1000px) {
           .qs2-grid { grid-template-columns:1fr !important; gap:48px !important; }
@@ -375,7 +375,7 @@ export default function QuoteSection() {
 
             <div style={{ width: "60px", height: "2px", background: "linear-gradient(90deg,#C41E3A,#D4AF37)", margin: "0 auto 28px", animation: "qs2-line-draw 1.2s 0.3s both" }} />
 
-            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.55)", fontWeight: 300, maxWidth: "560px", margin: "0 auto" }}>
+            <p style={{ fontSize: "17px", lineHeight: 1.8, color: "rgba(17,17,17,0.70)", fontWeight: 300, maxWidth: "560px", margin: "0 auto" }}>
               Upload your artwork. Choose your service. Let our craftsmen transform it into a masterpiece within hours.
             </p>
           </div>
@@ -411,7 +411,7 @@ export default function QuoteSection() {
                           <span style={{ fontSize: "15px", fontWeight: 600, color: "#111", letterSpacing: "-0.01em" }}>{f.title}</span>
                           <span className="qs2-feat-stat">{f.stat}</span>
                         </div>
-                        <span style={{ fontSize: "13px", color: "rgba(17,17,17,0.5)", lineHeight: 1.5, fontWeight: 300 }}>{f.description}</span>
+                        <span style={{ fontSize: "13px", color: "rgba(17,17,17,0.65)", lineHeight: 1.5, fontWeight: 300 }}>{f.description}</span>
                       </div>
                     </div>
                   </div>
@@ -423,7 +423,7 @@ export default function QuoteSection() {
                 {QUOTE_STATS.map(([val, label]) => (
                   <div key={label} style={{ padding: "20px 16px", background: "#fafafa", textAlign: "center", borderRight: "1px solid rgba(17,17,17,0.08)" }}>
                     <div className="qs2-display" style={{ fontSize: "26px", fontWeight: 800, color: "#C41E3A", lineHeight: 1 }}>{val}</div>
-                    <div style={{ fontSize: "11px", color: "rgba(17,17,17,0.45)", marginTop: "4px", letterSpacing: "0.06em" }}>{label}</div>
+                    <div style={{ fontSize: "11px", color: "rgba(17,17,17,0.58)", marginTop: "4px", letterSpacing: "0.06em" }}>{label}</div>
                   </div>
                 ))}
               </div>
@@ -451,7 +451,7 @@ export default function QuoteSection() {
                       <h3 className="qs2-display" style={{ fontSize: "32px", fontWeight: 800, color: "#111", margin: "8px 0 6px", lineHeight: 1.1 }}>
                         Get A <span style={{ color: "#C41E3A", fontStyle: "italic" }}>Quote</span>
                       </h3>
-                      <p style={{ fontSize: "13.5px", color: "rgba(17,17,17,0.5)", lineHeight: 1.6, fontWeight: 300 }}>
+                      <p style={{ fontSize: "13.5px", color: "rgba(17,17,17,0.65)", lineHeight: 1.6, fontWeight: 300 }}>
                         Detailed quote delivered within 24 hours.
                       </p>
                     </div>
@@ -464,7 +464,7 @@ export default function QuoteSection() {
                           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12l5.5 6L20 6" /></svg>
                         </div>
                         <h4 className="qs2-display" style={{ fontSize: "26px", fontWeight: 800, color: "#111", marginBottom: "10px" }}>Request Received</h4>
-                        <p style={{ fontSize: "14px", color: "rgba(17,17,17,0.55)", lineHeight: 1.6 }}>
+                        <p style={{ fontSize: "14px", color: "rgba(17,17,17,0.70)", lineHeight: 1.6 }}>
                           We&apos;ll reach out to <strong style={{ color: "#C41E3A" }}>{form.email || "you"}</strong> within 24 hours.
                         </p>
                       </div>
@@ -528,7 +528,7 @@ export default function QuoteSection() {
                               {files.map((file, idx) => (
                                 <li key={`${file.name}-${idx}`} className="qs2-file-row">
                                   <span style={{ display: "flex", alignItems: "center", gap: "8px", minWidth: 0 }}>
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(17,17,17,0.45)" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M14 2.5H7a1.5 1.5 0 0 0-1.5 1.5v16A1.5 1.5 0 0 0 7 21.5h10a1.5 1.5 0 0 0 1.5-1.5V8L14 2.5z" /><path d="M13.5 2.5V8H19" /></svg>
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(17,17,17,0.58)" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M14 2.5H7a1.5 1.5 0 0 0-1.5 1.5v16A1.5 1.5 0 0 0 7 21.5h10a1.5 1.5 0 0 0 1.5-1.5V8L14 2.5z" /><path d="M13.5 2.5V8H19" /></svg>
                                     <span style={{ fontSize: "12.5px", color: "rgba(17,17,17,0.75)", fontWeight: 500, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{file.name}</span>
                                     <span className="qs2-mono" style={{ fontSize: "11px", color: "rgba(17,17,17,0.4)", flexShrink: 0 }}>{formatBytes(file.size)}</span>
                                   </span>

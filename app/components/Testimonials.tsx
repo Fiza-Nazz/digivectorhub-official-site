@@ -63,7 +63,7 @@ export default function Testimonials() {
         .tm-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:#eee; border:1px solid #eee; }
         .tm-stat { background:#fff; padding:32px 20px; text-align:center; }
         .tm-stat-value { font-family:var(--font-heading); font-size:clamp(32px,4vw,44px); font-weight:800; line-height:1; }
-        .tm-stat-label { font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:#999; margin-top:8px; }
+        .tm-stat-label { font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-caption); margin-top:8px; }
         .tm-cta { display:inline-flex; align-items:center; gap:8px; margin-top:32px; padding:14px 28px; background:linear-gradient(135deg,#C41E3A,#a01830); color:#fff; font-size:12px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; }
         .tm-cta:hover { opacity:0.92; }
         @media (max-width:980px) {
@@ -85,7 +85,7 @@ export default function Testimonials() {
             <h2 id="trust-heading" className="tm-display" style={{ fontSize: "clamp(32px,4.5vw,48px)", fontWeight: 800, color: "#111", margin: "12px 0 16px", lineHeight: 1.1 }}>
               Trusted by <span style={{ color: "#C41E3A", fontStyle: "italic" }}>{SITE_STATS.clientsLabel}</span> Clients
             </h2>
-            <p style={{ fontSize: 16, lineHeight: 1.75, color: "#666", fontWeight: 300 }}>
+            <p style={{ fontSize: 16, lineHeight: 1.75, color: "var(--text-body)", fontWeight: 300 }}>
               USA-based embroidery digitizing, vector art, and custom patches — {SITE_STATS.satisfactionLabel} satisfaction, {SITE_STATS.turnaroundLabel} standard turnaround.
             </p>
           </div>
@@ -95,7 +95,7 @@ export default function Testimonials() {
               <article key={item.title} className="tm-pillar">
                 <span style={{ fontSize: 10, letterSpacing: "0.14em", textTransform: "uppercase", color: "#C41E3A", fontWeight: 700 }}>{item.service}</span>
                 <h3 className="tm-display" style={{ fontSize: 22, fontWeight: 700, color: "#111", margin: "10px 0 8px" }}>{item.title}</h3>
-                <p style={{ fontSize: 14, lineHeight: 1.7, color: "#666", margin: 0 }}>{item.body}</p>
+                <p style={{ fontSize: 14, lineHeight: 1.7, color: "var(--text-body)", margin: 0 }}>{item.body}</p>
               </article>
             ))}
           </div>

@@ -731,7 +731,7 @@ export default function BlogPostPage() {
           font-weight: 500;
         }
         .breadcrumb-link {
-          color: #9a8a83;
+          color: var(--text-warm-muted);
           text-decoration: none;
           transition: color 0.2s ease;
         }
@@ -817,7 +817,7 @@ export default function BlogPostPage() {
           gap: 6px;
           font-size: 13px;
           font-weight: 600;
-          color: #6b5b56;
+          color: var(--text-warm);
         }
         .meta-divider {
           width: 4px;
@@ -931,7 +931,7 @@ export default function BlogPostPage() {
           font-weight: 800;
           letter-spacing: 0.18em;
           text-transform: uppercase;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
         }
         .section-heading {
           font-family: var(--font-heading);
@@ -1016,7 +1016,7 @@ export default function BlogPostPage() {
           font-size: 13.5px;
           font-weight: 400;
           line-height: 1.65;
-          color: #7a6962;
+          color: var(--text-warm);
         }
 
         /* ================================ STITCH TABLE ================================ */
@@ -1071,7 +1071,7 @@ export default function BlogPostPage() {
           font-size: 14px;
           font-weight: 300;
           line-height: 1.6;
-          color: #7a6962;
+          color: var(--text-warm);
         }
 
         /* ================================ MISTAKES GRID ================================ */
@@ -1109,7 +1109,7 @@ export default function BlogPostPage() {
           font-size: 13px;
           font-weight: 300;
           line-height: 1.6;
-          color: #7a6962;
+          color: var(--text-warm);
         }
 
         /* ================================== FAQ ==================================== */
@@ -1165,7 +1165,7 @@ export default function BlogPostPage() {
           font-size: 13.5px;
           font-weight: 300;
           line-height: 1.7;
-          color: #7a6962;
+          color: var(--text-warm);
         }
 
         /* ============================== CLOSING CTA ============================== */
@@ -1276,7 +1276,7 @@ export default function BlogPostPage() {
           font-weight: 500;
           line-height: 1.4;
           text-align: left;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
           background: none;
           border: none;
           cursor: pointer;

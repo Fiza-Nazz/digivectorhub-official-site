@@ -1033,7 +1033,7 @@ export default function VectorArtPage() {
           font-weight: 300;
           letter-spacing: 0.08em;
           text-transform: uppercase;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
         }
 
         /* ============================ HERO IMAGE STACK =============================== */
@@ -1307,7 +1307,7 @@ export default function VectorArtPage() {
           font-weight: 800;
           letter-spacing: 0.14em;
           text-transform: uppercase;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
         }
         .req-mark {
           color: #c41e3a;
@@ -1332,7 +1332,7 @@ export default function VectorArtPage() {
           transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
         }
         .field-input::placeholder {
-          color: #b8a8a2;
+          color: var(--text-warm-hint);
           font-weight: 300;
         }
         .field-default:hover {
@@ -1364,7 +1364,7 @@ export default function VectorArtPage() {
         .char-counter {
           font-size: 11px;
           font-weight: 600;
-          color: #b8a8a2;
+          color: var(--text-warm-hint);
         }
         .char-counter-warn {
           color: #c9a24b;
@@ -1386,7 +1386,7 @@ export default function VectorArtPage() {
           font-size: 12.5px;
           font-weight: 700;
           letter-spacing: 0.04em;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
           background: white;
           border: none;
           cursor: pointer;
@@ -1408,7 +1408,7 @@ export default function VectorArtPage() {
           font-size: 12px;
           font-weight: 700;
           letter-spacing: 0.03em;
-          color: #6b5b56;
+          color: var(--text-warm);
           background: #fff7f4;
           border: 1.5px solid #f0dcd6;
           clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
@@ -1453,7 +1453,7 @@ export default function VectorArtPage() {
         .dropzone-text {
           font-size: 13px;
           font-weight: 400;
-          color: #9a8a83;
+          color: var(--text-warm-muted);
         }
         .dropzone-filename {
           font-weight: 700;

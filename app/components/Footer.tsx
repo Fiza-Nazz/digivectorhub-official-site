@@ -189,9 +189,9 @@ export default function Footer() {
         .ft7-lnk::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:#D4AF37;transition:width .3s cubic-bezier(.16,1,.3,1);}
         .ft7-lnk:hover{color:#C41E3A;}
         .ft7-lnk:hover::after{width:100%;}
-        .ft7-ct{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(17,17,17,.45);margin-bottom:18px;display:block;}
+        .ft7-ct{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(17,17,17,.58);margin-bottom:18px;display:block;}
 
-        .ft7-cr{display:flex;align-items:center;gap:11px;font-size:13px;color:rgba(17,17,17,.62);text-decoration:none;padding:5px 0;transition:color .25s;}
+        .ft7-cr{display:flex;align-items:center;gap:11px;font-size:13px;color:rgba(17,17,17,.72);text-decoration:none;padding:5px 0;transition:color .25s;}
         a.ft7-cr:hover{color:#C41E3A;}
         a.ft7-cr:hover .ft7-ci{background:#C41E3A;color:#fff;border-color:transparent;}
         .ft7-ci{width:30px;height:30px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border:1px solid rgba(17,17,17,.12);color:#C41E3A;background:#fff;transition:all .25s ease;}
@@ -204,7 +204,7 @@ export default function Footer() {
         .ft7-quote-btn:hover{opacity:.9;}
 
         .ft7-trust{display:flex;gap:0;border-top:1px solid rgba(17,17,17,.08);border-bottom:1px solid rgba(17,17,17,.08);}
-        .ft7-tc{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:16px 8px;border-right:1px solid rgba(17,17,17,.08);font-size:11px;font-weight:600;color:rgba(17,17,17,.55);letter-spacing:.02em;transition:background .25s,color .25s;cursor:default;}
+        .ft7-tc{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:16px 8px;border-right:1px solid rgba(17,17,17,.08);font-size:11px;font-weight:600;color:rgba(17,17,17,.70);letter-spacing:.02em;transition:background .25s,color .25s;cursor:default;}
         .ft7-tc:last-child{border-right:none;}
         .ft7-tc:hover{background:#fdf8f5;color:#C41E3A;}
         .ft7-tc svg{color:#C41E3A;flex-shrink:0;}
@@ -214,8 +214,8 @@ export default function Footer() {
         .ft7-mtrack:hover{animation-play-state:paused;}
         .ft7-mi{flex-shrink:0;font-family:var(--font-body);font-size:10px;font-weight:500;letter-spacing:.14em;color:rgba(255,255,255,.35);display:flex;align-items:center;gap:12px;}
 
-        .ft7-legal{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 40px;font-size:12px;color:rgba(17,17,17,.38);background:#fff;border-top:1px solid rgba(17,17,17,.08);}
-        .ft7-ll{color:rgba(17,17,17,.42);text-decoration:none;transition:color .2s;}
+        .ft7-legal{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 40px;font-size:12px;color:rgba(17,17,17,.50);background:#fff;border-top:1px solid rgba(17,17,17,.08);}
+        .ft7-ll{color:rgba(17,17,17,.55);text-decoration:none;transition:color .2s;}
         .ft7-ll:hover{color:#C41E3A;}
 
         @media(max-width:900px){
@@ -342,7 +342,7 @@ export default function Footer() {
                   style={{ height: "82px", width: "auto", maxWidth: "260px", display: "block", objectFit: "contain", mixBlendMode: "multiply" }}
                 />
               </div>
-              <p style={{ fontSize: "13px", lineHeight: 1.72, color: "rgba(17,17,17,.52)", fontWeight: 300, maxWidth: "256px", marginBottom: "20px" }}>
+              <p style={{ fontSize: "13px", lineHeight: 1.72, color: "rgba(17,17,17,.65)", fontWeight: 300, maxWidth: "256px", marginBottom: "20px" }}>
                 Professional embroidery digitizing, vector art, and custom patches for businesses and brands across the USA.
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: "9px" }}>
